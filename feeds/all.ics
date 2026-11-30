@@ -8,82 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:296eb0b4@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261129T033000Z
-DTEND:20261129T053000Z
-SUMMARY:An afternoon with accordionist James Crabb
-LOCATION:Hunters Hill Town Hall\, 22 Alexandra St\, Hunters Hill NSW 2110\,
-  Australia
-DESCRIPTION:Hunters Hill Music\nVenue: Hunters Hill Town Hall\nConfirm deta
- ils and book: https://whatson.cityofsydney.nsw.gov.au/events/an-afternoon-
- with-accordionist-james-crabb\nListing source: City of Sydney What's On. T
- imes and availability change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/an-afternoon-with-accord
- ionist-james-crabb
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:a63b8402@matinee-finder
-DTSTAMP:20261029T230111Z
-LAST-MODIFIED:20261029T230111Z
-SEQUENCE:0
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Hamed Sadeghi
-LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
- 0
-DESCRIPTION:Utzon Music 2026\nVenue: Utzon Room\, Sydney Opera House\nConfi
- rm details and book: https://www.sydneyoperahouse.com/utzon-music-2026/ham
- ed-sadeghi\nListing source: Sydney Opera House. Times and availability cha
- nge - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/utzon-music-2026/hamed-sadeghi
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:cbb24b11@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20261129T040000Z
-DTEND:20261129T060000Z
-SUMMARY:Yasamin Shahhosseini
-LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
- 0
-DESCRIPTION:Utzon Music 2026\nVenue: Utzon Room\, Sydney Opera House\nConfi
- rm details and book: https://www.sydneyoperahouse.com/utzon-music-2026/yas
- amin-shahhosseini\nListing source: Sydney Opera House. Times and availabil
- ity change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/utzon-music-2026/yasamin-shahhosseini
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:7e5694cd@matinee-finder
-DTSTAMP:20261101T070321Z
-LAST-MODIFIED:20261101T070321Z
-SEQUENCE:1
-DTSTART:20261129T060000Z
-DTEND:20261129T080000Z
-SUMMARY:Semele by Handel - Pinchgut Opera
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Pinchgut Opera\nVenue: City Recital Hall\nConfirm details and b
- ook: https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/\nLi
- sting source: City Recital Hall. Times and availability change - always co
- nfirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/
-CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:85329c2f@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -304,6 +228,26 @@ DESCRIPTION:Various artists\nVenue: Master Music Studio\nConfirm details an
  nd availability change - always confirm with the venue.
 URL:https://whatson.cityofsydney.nsw.gov.au/events/encore-performance-the-g
  olden-age-of-piano
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:6d002053@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20261205T073000Z
+DTEND:20261205T093000Z
+SUMMARY:The 66th Annual Festival of Lessons and Carols
+LOCATION:Pitt Street Uniting Church\, 264 Pitt Street\, Sydney NSW 2000
+DESCRIPTION:Sydney University Musical Society\nVenue: Pitt Street Uniting C
+ hurch\nConfirm details and book: https://whatson.cityofsydney.nsw.gov.au/e
+ vents/the-66th-annual-festival-of-lessons-and-carols\nListing source: City
+  of Sydney What's On. Times and availability change - always confirm with 
+ the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/the-66th-annual-festival
+ -of-lessons-and-carols
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -788,6 +732,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:424cda1f@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20261219T053000Z
+DTEND:20261219T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:8a11436d@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -842,24 +804,6 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
 URL:https://www.sydneyoperahouse.com/opera-australia/2026-season/great-oper
  a-hits-2026
 CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:89b735e7@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:2
-DTSTART:20261226T053000Z
-DTEND:20261226T073000Z
-SUMMARY:Monthly QVB Classical Pop-Up Concert
-LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
-DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
- ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
- pop-up\nListing source: City of Sydney What's On. Times and availability c
- hange - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
-CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1333,6 +1277,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:76e770eb@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270123T053000Z
+DTEND:20270123T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:bcbe9498@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -1702,6 +1664,25 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
  nd availability change - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/la-boheme
 CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4002e317@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270201T090000Z
+DTEND:20270201T110000Z
+SUMMARY:Incarnations by Tan Dun
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Opera House\nVenue: Concert Hall\, Sydney Opera House\nC
+ onfirm details and book: https://www.sydneyoperahouse.com/classical-music/
+ incarnations-tan-dun\nListing source: Sydney Opera House. Times and availa
+ bility change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/classical-music/incarnations-tan-dun
+CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -3002,6 +2983,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f322c023@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270227T053000Z
+DTEND:20270227T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:45963aa8@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -3974,6 +3973,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:2793c374@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270327T053000Z
+DTEND:20270327T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:afabd3e6@matinee-finder
 DTSTAMP:20261110T034551Z
 LAST-MODIFIED:20261110T034551Z
@@ -4801,6 +4818,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c72eec13@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270424T063000Z
+DTEND:20270424T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:e4d1e51e@matinee-finder
 DTSTAMP:20261112T010100Z
 LAST-MODIFIED:20261112T010100Z
@@ -5380,6 +5415,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f8792db6@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270522T063000Z
+DTEND:20270522T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:bfd7910b@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -5910,6 +5963,24 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
  the venue.
 URL:https://www.sydneysymphony.com/events/simone-young-conducts-beethoven-s
  ymphonies-8-and-9-2027
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f0261646@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270626T063000Z
+DTEND:20270626T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -6511,6 +6582,24 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
 URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/masked-bal
  l
 CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:57f80ff2@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270724T063000Z
+DTEND:20270724T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7495,6 +7584,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:dc32f573@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270828T063000Z
+DTEND:20270828T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5f92c0c5@matinee-finder
 DTSTAMP:20261128T014234Z
 LAST-MODIFIED:20261128T014234Z
@@ -8087,6 +8194,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:946355e0@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20270925T063000Z
+DTEND:20270925T083000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:30c1578d@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -8551,6 +8676,24 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Shoalhaven Entertainment Cent
  ts/colourful-characters-in-nowra\nListing source: Sydney Symphony Orchestr
  a. Times and availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/colourful-characters-in-nowra
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:c35fb4fc@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20271023T053000Z
+DTEND:20271023T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -9316,6 +9459,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:126d50cc@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20271127T053000Z
+DTEND:20271127T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:b5cdf336@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -9503,6 +9664,24 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
  assical-christmas-2027\nListing source: Sydney Symphony Orchestra. Times a
  nd availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/a-classical-christmas-2027
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f2ae2272@matinee-finder
+DTSTAMP:20261130T005448Z
+LAST-MODIFIED:20261130T005448Z
+SEQUENCE:0
+DTSTART:20271218T053000Z
+DTEND:20271218T073000Z
+SUMMARY:Monthly QVB Classical Pop-Up Concert
+LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
+DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
+ pop-up\nListing source: City of Sydney What's On. Times and availability c
+ hange - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
