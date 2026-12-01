@@ -26,6 +26,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:f2426275@matinee-finder
+DTSTAMP:20261201T084617Z
+LAST-MODIFIED:20261201T084617Z
+SEQUENCE:0
+DTSTART:20261201T074500Z
+DTEND:20261201T094500Z
+SUMMARY:Behemoth! Preview & Sydney Gala with Live Music
+LOCATION:Hayden Orpheum Picture Palace\, 380 Military Road\, Cremorne NSW 2
+ 090
+DESCRIPTION:Various artists\nVenue: Hayden Orpheum Picture Palace\nConfirm 
+ details and book: https://whatson.cityofsydney.nsw.gov.au/events/behemoth-
+ preview-sydney-gala-with-live-music\nListing source: City of Sydney What's
+  On. Times and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/behemoth-preview-sydney-
+ gala-with-live-music
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:c74dcae7@matinee-finder
 DTSTAMP:20261110T034551Z
 LAST-MODIFIED:20261110T034551Z
@@ -1687,6 +1707,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:18ae831a@matinee-finder
+DTSTAMP:20261201T084617Z
+LAST-MODIFIED:20261201T084617Z
+SEQUENCE:0
+DTSTART:20270202T083000Z
+DTEND:20270202T103000Z
+SUMMARY:Opera in the pub - The Sounds of Summer
+LOCATION:Keg & Brew Hotel\, upstairs Level 2\, 26 Foveaux St\, Surry Hills 
+ NSW 2010\, Australia
+DESCRIPTION:Opera Bites\nVenue: Keg & Brew Hotel\, upstairs Level 2\nConfir
+ m details and book: https://whatson.cityofsydney.nsw.gov.au/events/opera-i
+ n-the-pub-at-the-harold-opera-hijinks\nListing source: City of Sydney What
+ 's On. Times and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/opera-in-the-pub-at-the-
+ harold-opera-hijinks
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2cdedb04@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -3335,6 +3375,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a2d2c08e@matinee-finder
+DTSTAMP:20261201T084617Z
+LAST-MODIFIED:20261201T084617Z
+SEQUENCE:0
+DTSTART:20270309T080000Z
+DTEND:20270309T100000Z
+SUMMARY:Perfect Dischord: Marc Bouchkov and Aura Go
+LOCATION:The Great Synagogue\, 187A Elizabeth St\, Sydney NSW 2000\, Austra
+ lia
+DESCRIPTION:Live at Yours\nVenue: The Great Synagogue\nConfirm details and 
+ book: https://whatson.cityofsydney.nsw.gov.au/events/perfect-dischord-marc
+ -bouchkov-and-aura-go-copy\nListing source: City of Sydney What's On. Time
+ s and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/perfect-dischord-marc-bo
+ uchkov-and-aura-go-copy
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:4c82e02f@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -3350,6 +3410,26 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
  nd availability change - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/la-boheme
 CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:9b8b6e33@matinee-finder
+DTSTAMP:20261201T084617Z
+LAST-MODIFIED:20261201T084617Z
+SEQUENCE:0
+DTSTART:20270310T080000Z
+DTEND:20270310T100000Z
+SUMMARY:Perfect Dischord: Marc Bouchkov and Aura Go
+LOCATION:The Great Synagogue\, 187A Elizabeth St\, Sydney NSW 2000\, Austra
+ lia
+DESCRIPTION:Live at Yours\nVenue: The Great Synagogue\nConfirm details and 
+ book: https://whatson.cityofsydney.nsw.gov.au/events/perfect-dischord-marc
+ -bouchkov-and-aura-go-copy\nListing source: City of Sydney What's On. Time
+ s and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/perfect-dischord-marc-bo
+ uchkov-and-aura-go-copy
+CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
