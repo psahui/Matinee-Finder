@@ -8,124 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:85329c2f@matinee-finder
-DTSTAMP:20261101T070321Z
-LAST-MODIFIED:20261101T070321Z
-SEQUENCE:1
-DTSTART:20261201T010000Z
-DTEND:20261201T030000Z
-SUMMARY:Semele by Handel - Pinchgut Opera
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Pinchgut Opera\nVenue: City Recital Hall\nConfirm details and b
- ook: https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/\nLi
- sting source: City Recital Hall. Times and availability change - always co
- nfirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/
-CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f2426275@matinee-finder
-DTSTAMP:20261201T084617Z
-LAST-MODIFIED:20261201T084617Z
-SEQUENCE:0
-DTSTART:20261201T074500Z
-DTEND:20261201T094500Z
-SUMMARY:Behemoth! Preview & Sydney Gala with Live Music
-LOCATION:Hayden Orpheum Picture Palace\, 380 Military Road\, Cremorne NSW 2
- 090
-DESCRIPTION:Various artists\nVenue: Hayden Orpheum Picture Palace\nConfirm 
- details and book: https://whatson.cityofsydney.nsw.gov.au/events/behemoth-
- preview-sydney-gala-with-live-music\nListing source: City of Sydney What's
-  On. Times and availability change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/behemoth-preview-sydney-
- gala-with-live-music
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c74dcae7@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261201T083000Z
-DTEND:20261201T103000Z
-SUMMARY:Opera in the Pub - Rudolpho's Christmas
-LOCATION:Keg & Brew Hotel\, upstairs Level 2\, 26 Foveaux St\, Surry Hills 
- NSW 2010\, Australia
-DESCRIPTION:Opera Bites\nVenue: Keg & Brew Hotel\, upstairs Level 2\nConfir
- m details and book: https://whatson.cityofsydney.nsw.gov.au/events/opera-i
- n-the-pub-race-you-to-the-opera-copy\nListing source: City of Sydney What'
- s On. Times and availability change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/opera-in-the-pub-race-yo
- u-to-the-opera-copy
-CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:fad1a38d@matinee-finder
-DTSTAMP:20261112T010100Z
-LAST-MODIFIED:20261112T010100Z
-SEQUENCE:0
-DTSTART:20261202T021500Z
-DTEND:20261202T041500Z
-SUMMARY:22nd Young Maestros Community Concert
-LOCATION:St. James' Church\, St. James' Church\, King Street\, Sydney NSW\,
-  Australia
-DESCRIPTION:Various artists\nVenue: St. James' Church\nConfirm details and 
- book: https://whatson.cityofsydney.nsw.gov.au/events/22nd-young-maestros-c
- ommunity-concert\nListing source: City of Sydney What's On. Times and avai
- lability change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/22nd-young-maestros-comm
- unity-concert
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:02b0d573@matinee-finder
-DTSTAMP:20261026T225430Z
-LAST-MODIFIED:20261026T225430Z
-SEQUENCE:2
-DTSTART:20261202T080000Z
-DTEND:20261202T100000Z
-SUMMARY:Harry Potter and the Philosopher’s Stone In Concert - Sydney Symp
- hony Orchestra
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
- ouse\nConfirm details and book: https://www.sydneysymphony.com/events/harr
- y-potter-and-the-philosophers-stone-in-concert\nListing source: Sydney Sym
- phony Orchestra. Times and availability change - always confirm with the v
- enue.
-URL:https://www.sydneysymphony.com/events/harry-potter-and-the-philosophers
- -stone-in-concert
-CATEGORIES:film
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:5c738882@matinee-finder
-DTSTAMP:20261101T070321Z
-LAST-MODIFIED:20261101T070321Z
-SEQUENCE:1
-DTSTART:20261202T080000Z
-DTEND:20261202T100000Z
-SUMMARY:Semele by Handel - Pinchgut Opera
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Pinchgut Opera\nVenue: City Recital Hall\nConfirm details and b
- ook: https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/\nLi
- sting source: City Recital Hall. Times and availability change - always co
- nfirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/semele-by-handel/
-CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:b0a2c57f@matinee-finder
 DTSTAMP:20261026T225430Z
 LAST-MODIFIED:20261026T225430Z
@@ -413,6 +295,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:47a88260@matinee-finder
+DTSTAMP:20261202T152017Z
+LAST-MODIFIED:20261202T152017Z
+SEQUENCE:0
+DTSTART:20261209T090000Z
+DTEND:20261209T110000Z
+SUMMARY:Handel’s Messiah - Sydney Philharmonia Choirs
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
+ hilharmonia-choirs/2026-season/handels-messiah\nListing source: Sydney Ope
+ ra House. Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season
+ /handels-messiah
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:189add81@matinee-finder
 DTSTAMP:20261101T063455Z
 LAST-MODIFIED:20261101T063455Z
@@ -581,25 +483,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:f4ce1183@matinee-finder
-DTSTAMP:20261118T011926Z
-LAST-MODIFIED:20261118T011926Z
-SEQUENCE:2
-DTSTART:20261212T233000Z
-DTEND:20261213T013000Z
-SUMMARY:Willoughby Symphony Orchestra: Spirit Of Christmas 2026
-LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
- l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
- hby-symphony-orchestra-spirit-of-christmas-2026/\nListing source: The Conc
- ourse. Times and availability change - always confirm with the venue.
-URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-spi
- rit-of-christmas-2026/
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:7595f144@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -615,6 +498,25 @@ DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera
  ra House. Times and availability change - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season
  /handels-messiah
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:f4ce1183@matinee-finder
+DTSTAMP:20261202T152017Z
+LAST-MODIFIED:20261202T152017Z
+SEQUENCE:3
+DTSTART:20261213T030000Z
+DTEND:20261213T050000Z
+SUMMARY:Willoughby Symphony Orchestra: Spirit Of Christmas 2026
+LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-spirit-of-christmas-2026/\nListing source: The Conc
+ ourse. Times and availability change - always confirm with the venue.
+URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-spi
+ rit-of-christmas-2026/
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1156,6 +1058,25 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
  nd availability change - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/la-boheme
 CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:418d9658@matinee-finder
+DTSTAMP:20261202T152017Z
+LAST-MODIFIED:20261202T152017Z
+SEQUENCE:0
+DTSTART:20270114T083000Z
+DTEND:20270114T103000Z
+SUMMARY:Today In Our Memories – A Jazz Concert
+LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
+DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
+ ails and book: https://www.theconcourse.com.au/event/today-in-our-memories
+ -a-jazz-concert/\nListing source: The Concourse. Times and availability ch
+ ange - always confirm with the venue.
+URL:https://www.theconcourse.com.au/event/today-in-our-memories-a-jazz-conc
+ ert/
+CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -7283,6 +7204,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:21d5149e@matinee-finder
+DTSTAMP:20261202T152017Z
+LAST-MODIFIED:20261202T152017Z
+SEQUENCE:0
+DTSTART:20270812T093000Z
+DTEND:20270812T113000Z
+SUMMARY:Maayan Licht & {oh!} Orkiestra
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Opera House\nVenue: Concert Hall\, Sydney Opera House\nC
+ onfirm details and book: https://www.sydneyoperahouse.com/classical-music/
+ maayan-licht-oh-orkiestra\nListing source: Sydney Opera House. Times and a
+ vailability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/classical-music/maayan-licht-oh-orkies
+ tra
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:28399c36@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -9653,6 +9594,27 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Coliseum Theatre\nConfirm det
  and availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/christmas-spectacular-in-western-
  sydney-2027
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:7ebd2824@matinee-finder
+DTSTAMP:20261202T152017Z
+LAST-MODIFIED:20261202T152017Z
+SEQUENCE:0
+DTSTART:20271203T090000Z
+DTEND:20271203T110000Z
+SUMMARY:Monteverdi Vespers - Sydney Philharmonia Choirs
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
+ hilharmonia-choirs/2027-season/monteverdi-vespers\nListing source: Sydney 
+ Opera House. Times and availability change - always confirm with the venue
+ .
+URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027-season
+ /monteverdi-vespers
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
