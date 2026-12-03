@@ -203,6 +203,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:398c3520@matinee-finder
+DTSTAMP:20261203T200035Z
+LAST-MODIFIED:20261203T200035Z
+SEQUENCE:0
+DTSTART:20261213T050000Z
+DTEND:20261213T070000Z
+SUMMARY:Alexander conducts Mozart and Beethoven
+LOCATION:Pitt Street Uniting Church\, Pitt Street Uniting Church\, Pitt Str
+ eet\, Sydney NSW\, Australia
+DESCRIPTION:Alexander Yau\nVenue: Pitt Street Uniting Church\nConfirm detai
+ ls and book: https://whatson.cityofsydney.nsw.gov.au/events/alexander-cond
+ ucts-mozart-and-beethoven\nListing source: City of Sydney What's On. Times
+  and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/alexander-conducts-mozar
+ t-and-beethoven
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:66f6d44b@matinee-finder
 DTSTAMP:20261110T034551Z
 LAST-MODIFIED:20261110T034551Z
@@ -356,20 +376,21 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:73c6fc21@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+UID:988b6c8c@matinee-finder
+DTSTAMP:20261203T200035Z
+LAST-MODIFIED:20261203T200035Z
+SEQUENCE:0
 DTSTART:20270129T233000Z
 DTEND:20270130T013000Z
-SUMMARY:Rowdy Classics with the Sydney Symphony - Sydney Symphony Orchestra
+SUMMARY:Classics for Everyone with the Sydney Symphony - Sydney Symphony Or
+ chestra
 LOCATION:Sydney Town Hall\, 483 George St\, Sydney NSW 2000
 DESCRIPTION:Sydney Symphony Orchestra\nVenue: Sydney Town Hall\nConfirm det
- ails and book: https://www.sydneysymphony.com/events/rowdy-classics-with-t
- he-sydney-symphony-2027\nListing source: Sydney Symphony Orchestra. Times 
- and availability change - always confirm with the venue.
-URL:https://www.sydneysymphony.com/events/rowdy-classics-with-the-sydney-sy
- mphony-2027
+ ails and book: https://www.sydneysymphony.com/events/classics-for-everyone
+ -with-the-sydney-symphony-2027\nListing source: Sydney Symphony Orchestra.
+  Times and availability change - always confirm with the venue.
+URL:https://www.sydneysymphony.com/events/classics-for-everyone-with-the-sy
+ dney-symphony-2027
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -2179,6 +2200,66 @@ DESCRIPTION:Australian Chamber Orchestra\nVenue: Concert Hall\, Sydney Oper
  the venue.
 URL:https://www.sydneyoperahouse.com/australian-chamber-orchestra/2027-seas
  on/strauss-four-last-songs
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ac7f82c0@matinee-finder
+DTSTAMP:20261203T200035Z
+LAST-MODIFIED:20261203T200035Z
+SEQUENCE:0
+DTSTART:20271204T030000Z
+DTEND:20271204T050000Z
+SUMMARY:Carols at the House - Sydney Philharmonia Choirs
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
+ hilharmonia-choirs/2027-season/carols-house\nListing source: Sydney Opera 
+ House. Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027-season
+ /carols-house
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:8243760a@matinee-finder
+DTSTAMP:20261203T200035Z
+LAST-MODIFIED:20261203T200035Z
+SEQUENCE:0
+DTSTART:20271205T000000Z
+DTEND:20271205T020000Z
+SUMMARY:Carols at the House - Sydney Philharmonia Choirs
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
+ hilharmonia-choirs/2027-season/carols-house\nListing source: Sydney Opera 
+ House. Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027-season
+ /carols-house
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ebd11028@matinee-finder
+DTSTAMP:20261203T200035Z
+LAST-MODIFIED:20261203T200035Z
+SEQUENCE:0
+DTSTART:20271205T030000Z
+DTEND:20271205T050000Z
+SUMMARY:Carols at the House - Sydney Philharmonia Choirs
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
+ hilharmonia-choirs/2027-season/carols-house\nListing source: Sydney Opera 
+ House. Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027-season
+ /carols-house
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
