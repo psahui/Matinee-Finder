@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T07:00:35",
+ "generated_at": "2026-12-04T18:57:23",
  "generated_date": "2026-12-04",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 540,
-  "public": 517,
-  "matinee": 167,
-  "public_matinee": 144,
+  "total": 544,
+  "public": 521,
+  "matinee": 171,
+  "public_matinee": 148,
   "tba": 9,
   "needs_review": 1,
   "stale": 0
@@ -157,6 +157,7 @@
    "Omega Ensemble",
    "Opera Australia",
    "Pinchgut Opera",
+   "Salut! Baroque",
    "Selby & Friends",
    "Sydney Philharmonia Choirs",
    "Sydney Symphony Orchestra",
@@ -193,11 +194,13 @@
    "Beethoven",
    "Berlioz",
    "Bernstein",
+   "Bertali",
    "Ernest Bloch",
    "Boieldieu",
    "Brade",
    "Brahms",
    "Britten",
+   "Brixi",
    "Bruckner",
    "Le Camus",
    "André Caplet",
@@ -235,11 +238,13 @@
    "Dorothy Howell",
    "Andrew Howes",
    "Jens Joneleit",
+   "de San Juan",
    "Elena Kats-Chernin",
    "Klein",
    "György Kurtág",
    "Lambert",
    "Leclair",
+   "Leenhouts",
    "Ligeti",
    "Liszt",
    "Locke",
@@ -248,6 +253,7 @@
    "Mahler",
    "Mark Mancina",
    "Adam Manning",
+   "Marazzoli",
    "Ingram Marshall",
    "Missy Mazzoli",
    "Mendelssohn",
@@ -265,8 +271,10 @@
    "Orff",
    "Nathaniel Otley",
    "Arvo Pärt",
+   "Peri",
    "Picforth",
    "Pierpont",
+   "Playford",
    "Lauri Porra",
    "Poulenc",
    "Prokofiev",
@@ -311,8 +319,10 @@
    "Alex Turley",
    "Joseph Twist",
    "Pēteris Vasks",
+   "Veracini",
    "Verdi",
    "Vine",
+   "Vivaldi",
    "Wagner",
    "Rufus Wainwright",
    "Judith Weir",
@@ -350,6 +360,7 @@
    "City Recital Hall",
    "City of Sydney What's On",
    "North Sydney Symphony",
+   "Salut! Baroque",
    "Sydney Opera House",
    "Sydney Symphony Orchestra",
    "The Concourse",
@@ -362,15 +373,15 @@
    "status": "ok",
    "count": 216,
    "previous_count": 216,
-   "last_success": "2026-12-04T06:59:01",
+   "last_success": "2026-12-04T18:56:23",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
    "count": 154,
-   "previous_count": 150,
-   "last_success": "2026-12-04T06:59:52",
+   "previous_count": 154,
+   "last_success": "2026-12-04T18:56:32",
    "message": ""
   },
   {
@@ -378,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-04T06:59:56",
+   "last_success": "2026-12-04T18:57:01",
    "message": ""
   },
   {
@@ -386,7 +397,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-04T06:59:59",
+   "last_success": "2026-12-04T18:57:16",
    "message": ""
   },
   {
@@ -394,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-04T07:00:10",
+   "last_success": "2026-12-04T18:57:16",
    "message": ""
   },
   {
@@ -402,7 +413,7 @@
    "status": "ok",
    "count": 86,
    "previous_count": 86,
-   "last_success": "2026-12-04T07:00:15",
+   "last_success": "2026-12-04T18:57:16",
    "message": ""
   },
   {
@@ -410,16 +421,16 @@
    "status": "ok",
    "count": 64,
    "previous_count": 64,
-   "last_success": "2026-12-04T07:00:26",
+   "last_success": "2026-12-04T18:57:16",
    "message": ""
   },
   {
    "name": "Salut! Baroque",
-   "status": "failed",
-   "count": 0,
+   "status": "ok",
+   "count": 4,
    "previous_count": 0,
-   "last_success": "2026-11-29T11:02:10",
-   "message": "only 0 events (floor 2)"
+   "last_success": "2026-12-04T18:57:23",
+   "message": ""
   }
  ],
  "items": [
@@ -3097,6 +3108,116 @@
    "stale": false,
    "last_changed": "2026-11-01T18:03:21",
    "first_seen": "2026-11-01T18:03:21",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "e783cb83",
+   "title": "Time Travellers",
+   "raw_title": "Time Travellers",
+   "performer": "Salut! Baroque",
+   "performer_group": "Salut! Baroque",
+   "programme": null,
+   "composers": [
+    "de San Juan",
+    "Telemann",
+    "Marazzoli",
+    "Veracini",
+    "Peri",
+    "Vivaldi",
+    "Brixi",
+    "Bertali",
+    "Handel",
+    "Leenhouts",
+    "Playford"
+   ],
+   "works": [
+    {
+     "composer": "de San Juan",
+     "work": "¡A la fiesta, zagales dichosos ! (1728)"
+    },
+    {
+     "composer": "Telemann",
+     "work": "Concerto à 4 in G minor TWV 43:g4"
+    },
+    {
+     "composer": "Marazzoli",
+     "work": "Aria Dal cielo cader vid’io due stelle"
+    },
+    {
+     "composer": "Veracini",
+     "work": "Ouverture No.6 in G minor (1711)"
+    },
+    {
+     "composer": "Peri",
+     "work": "Aria Nel pur ardor de la più bella stella (1600)"
+    },
+    {
+     "composer": "Vivaldi",
+     "work": "Allegro from Overture to Opera Armida al campo d’Egitto RV 699 (1718)"
+    },
+    {
+     "composer": "Vivaldi",
+     "work": "Andante from Overture to Opera Farnace RV 711 (1726)"
+    },
+    {
+     "composer": "Vivaldi",
+     "work": "Aria L’ombre, l’aure, e ancora il rio (1713)"
+    },
+    {
+     "composer": "Brixi",
+     "work": "Aria Tu es Deus"
+    },
+    {
+     "composer": "Bertali",
+     "work": "Sonata a 8 in A minor"
+    },
+    {
+     "composer": "Handel",
+     "work": "Aria Piangerò la sorte mia (1724)"
+    },
+    {
+     "composer": "Leenhouts",
+     "work": "When Shall The Sun Shine (1986)"
+    },
+    {
+     "composer": "Playford",
+     "work": "Newcastle from The English Dancing Master (1651)"
+    }
+   ],
+   "venue_name": "Verbrugghen Hall, Conservatorium of Music",
+   "venue_group": "Verbrugghen Hall",
+   "venue_address": "Sydney Conservatorium of Music, Macquarie St, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 10,
+    "on_line": true
+   },
+   "url": "https://baroque.com.au/concerts/",
+   "source": "Salut! Baroque",
+   "date": "2027-01-17",
+   "time": "15:00",
+   "start_utc": "20270117T040000Z",
+   "time_confirmed": true,
+   "sort_key": 202701171500,
+   "date_string": "Sunday, 17 January 2027",
+   "time_string": "3:00 PM",
+   "month_key": "2027-01",
+   "month_label": "January 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_late",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-04T18:57:23",
+   "first_seen": "2026-12-04T18:57:23",
    "sequence": 0,
    "feed_format": 2
   },
@@ -15178,6 +15299,47 @@
    "feed_format": 2
   },
   {
+   "id": "c2cae521",
+   "title": "Borrowed Baroque",
+   "raw_title": "Borrowed Baroque",
+   "performer": "Salut! Baroque",
+   "performer_group": "Salut! Baroque",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Customs House",
+   "venue_group": "Other venues",
+   "venue_address": "31 Alfred St, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://baroque.com.au/concerts/",
+   "source": "Salut! Baroque",
+   "date": "2027-06-06",
+   "time": "15:00",
+   "start_utc": "20270606T050000Z",
+   "time_confirmed": true,
+   "sort_key": 202706061500,
+   "date_string": "Sunday, 06 June 2027",
+   "time_string": "3:00 PM",
+   "month_key": "2027-06",
+   "month_label": "June 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_late",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-04T18:57:23",
+   "first_seen": "2026-12-04T18:57:23",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "acf11e8f",
    "title": "Open Rehearsal with Benjamin Northey",
    "raw_title": "For Schools: Open Rehearsal with Benjamin Northey",
@@ -23692,6 +23854,51 @@
    "feed_format": 2
   },
   {
+   "id": "1016369a",
+   "title": "Cultural Collaborations",
+   "raw_title": "Cultural Collaborations",
+   "performer": "Salut! Baroque",
+   "performer_group": "Salut! Baroque",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Verbrugghen Hall, Sydney Conservatorium",
+   "venue_group": "Verbrugghen Hall",
+   "venue_address": "Sydney Conservatorium of Music, Macquarie St, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 10,
+    "on_line": true
+   },
+   "url": "https://baroque.com.au/concerts/",
+   "source": "Salut! Baroque",
+   "date": "2027-09-26",
+   "time": "15:00",
+   "start_utc": "20270926T050000Z",
+   "time_confirmed": true,
+   "sort_key": 202709261500,
+   "date_string": "Sunday, 26 September 2027",
+   "time_string": "3:00 PM",
+   "month_key": "2027-09",
+   "month_label": "September 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_late",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-04T18:57:23",
+   "first_seen": "2026-12-04T18:57:23",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "3390732e",
    "title": "Playerlink",
    "raw_title": "Playerlink",
@@ -27700,6 +27907,51 @@
    "stale": false,
    "last_changed": "2026-11-28T12:42:34",
    "first_seen": "2026-11-28T12:42:34",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "2fa0a910",
+   "title": "Musical Messaging",
+   "raw_title": "Musical Messaging",
+   "performer": "Salut! Baroque",
+   "performer_group": "Salut! Baroque",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Verbrugghen Hall, Sydney Conservatorium",
+   "venue_group": "Verbrugghen Hall",
+   "venue_address": "Sydney Conservatorium of Music, Macquarie St, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 10,
+    "on_line": true
+   },
+   "url": "https://baroque.com.au/concerts/",
+   "source": "Salut! Baroque",
+   "date": "2027-11-28",
+   "time": "15:00",
+   "start_utc": "20271128T040000Z",
+   "time_confirmed": true,
+   "sort_key": 202711281500,
+   "date_string": "Sunday, 28 November 2027",
+   "time_string": "3:00 PM",
+   "month_key": "2027-11",
+   "month_label": "November 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_late",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-04T18:57:23",
+   "first_seen": "2026-12-04T18:57:23",
    "sequence": 0,
    "feed_format": 2
   },
