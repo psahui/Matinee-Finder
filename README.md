@@ -35,7 +35,7 @@ step — `index.html` is plain HTML, CSS and JavaScript with no dependencies.
 | [North Sydney Symphony Orchestra](https://www.nsso.org.au/concerts) | Season content files behind the site's JS shell |
 | [City Recital Hall](https://www.cityrecitalhall.com/whats-on/) | JSON endpoint behind the What's On page; the hall's own genre picks out classical and opera, and its programme list supplies composers |
 | [City of Sydney What's On](https://whatson.cityofsydney.nsw.gov.au/categories/music-and-concerts) | Aggregator: the guide's event search, filtered to classical by the terms in `config.json` |
-| [Salut! Baroque](https://baroque.com.au/concerts/) | Season page, found from `/concerts/` because its address changes yearly; Sydney dates and the full programme. Supersedes the guide's programme-less copy |
+| [Salut! Baroque](https://baroque.com.au/concerts/) | The `/concerts/` page plus the season pages it links to, whose addresses change yearly; Sydney dates, and programmes where published. `/concerts/` wins on dates, as season pages have carried copy-paste slips. Supersedes the guide's programme-less copy |
 
 City of Sydney What's On is an aggregator of organiser-submitted listings, and it no
 longer marks anything as classical, so it is handled defensively. Only its music and
