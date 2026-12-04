@@ -929,11 +929,15 @@ def scrape_city_of_sydney(fetcher: Fetcher) -> List[Performance]:
     return performances
 
 
-# "Sydney: Sunday 15 November, 3.00pm Verbrugghen Hall, Conservatorium of Music"
-_SALUT_SYDNEY_LINE = re.compile(
-    rf"^Sydney\s*:\s*(?:({DAY_NAMES}),?\s+)?(\d{{1,2}})\s+({MONTH_NAMES}),?(?:\s+(\d{{4}}),?)?"
-    r"\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*(.*)$",
+# "Sydney: Sunday 15 November, 3.00pm Verbrugghen Hall, Conservatorium of Music",
+# sometimes with no "Sydney:" / "Canberra:" label at all.
+_SALUT_DATE_LINE = re.compile(
+    rf"^(?:(Sydney|Canberra)\s*:\s*)?(?:({DAY_NAMES}),?\s+)?(\d{{1,2}})\s+({MONTH_NAMES}),?"
+    r"(?:\s+(\d{4}),?)?\s+(\d{1,2})(?:[.:](\d{2}))?\s*(am|pm)\s*,?\s*(.*)$",
     re.IGNORECASE)
+# How an unlabelled line gives itself away as the Canberra performance.
+_SALUT_CANBERRA = re.compile(r"\b(?:Canberra|Forrest|Wesley Church|ACT)\b", re.IGNORECASE)
+_SALUT_HEADING = re.compile(r"^\s*Concert\s+\d+\b\s*[:|–—-]?\s*", re.IGNORECASE)
 
 
 def scrape_salut_baroque(fetcher: Fetcher) -> List[Performance]:
@@ -943,66 +947,82 @@ def scrape_salut_baroque(fetcher: Fetcher) -> List[Performance]:
     no programme; the ensemble's season page has every composer and work, so
     this source supplies them and the guide's copy is dropped as a duplicate.
 
-    The season page moves each year (/2026-concert-series-power-passion-politics/),
-    so it is found from /concerts/. Each concert is an <h3>Concert N: Title</h3>
-    followed by a "Sydney: Sunday 15 November, 3.00pm <venue>" line and a
-    programme written either "Composer – Work" or "<strong>Composer</strong> Work".
-    Canberra dates are ignored.
+    The /concerts/ page carries the current season in full, and links to a
+    season page whose address changes yearly (/2027-concert-season-brilliant-baroque/).
+    Both are read, /concerts/ first: its dates win where the two disagree,
+    because the season pages have carried copy-paste slips (2027's Concert 4
+    repeating Concert 3's dates). A season page still fills in a programme
+    that /concerts/ leaves out. Each concert starts at an <h3> reading
+    "Concert N", with the title after it or in the next <h3>, followed by a
+    "Sydney: Sunday 15 November, 3.00pm <venue>" line and a programme written
+    either "Composer – Work" or "<strong>Composer</strong> Work". Canberra
+    dates are ignored, including unlabelled ones naming a Canberra venue.
     """
     base = "https://baroque.com.au"
     index_url = f"{base}/concerts/"
+    this_year = now_sydney().year
 
     cached = fetcher.cached(index_url, "listing")
-    if cached is not None:
-        season_urls = cached.get("seasons", [])
-    else:
-        soup = BeautifulSoup(fetcher.get(index_url), "html.parser")
-        season_urls = []
+    if cached is None or "concerts" not in cached:
+        html = fetcher.get(index_url)
+        soup = BeautifulSoup(html, "html.parser")
+        seasons = []
         for a in soup.find_all("a", href=True):
-            href = a["href"]
-            if re.search(r"/\d{4}-concert-series", href) and href not in season_urls:
-                season_urls.append(href if href.startswith("http") else f"{base}{href}")
-        fetcher.store(index_url, {"seasons": season_urls})
+            href = a["href"] if a["href"].startswith("http") else f"{base}{a['href']}"
+            m = re.search(r"/(\d{4})-concert-(?:series|season)", href)
+            if m and int(m.group(1)) >= this_year and href not in seasons:
+                seasons.append(href)
+        cached = {"seasons": seasons, "concerts": _parse_salut_season(html)}
+        fetcher.store(index_url, cached)
 
-    performances: List[Performance] = []
-    for season_url in season_urls[:3]:
-        cached = fetcher.cached(season_url, "listing")
-        if cached is not None:
-            concerts = cached.get("concerts", [])
-        else:
-            concerts = _parse_salut_season(fetcher.get(season_url))
-            fetcher.store(season_url, {"concerts": concerts})
+    pages = [(index_url, cached["concerts"])]
+    for season_url in cached.get("seasons", [])[:2]:
+        season = fetcher.cached(season_url, "listing")
+        if season is None:
+            season = {"concerts": _parse_salut_season(fetcher.get(season_url))}
+            fetcher.store(season_url, season)
+        pages.append((season_url, season.get("concerts", [])))
 
+    chosen: Dict[str, dict] = {}
+    for url, concerts in pages:
         for c in concerts:
-            performances.append(Performance(
-                performer="Salut! Baroque",
-                title=c["title"],
-                date=datetime.fromisoformat(c["iso"]),
-                venue_name=c["venue"],
-                venue_address=lookup_venue_address(c["venue"]),
-                url=season_url,
-                source="Salut! Baroque",
-                works=c["works"],
-            ))
-    return performances
+            key = c["title"].lower()
+            if key not in chosen:
+                chosen[key] = dict(c, url=url)
+            elif not chosen[key]["works"]:
+                chosen[key]["works"] = c["works"]
+
+    return [Performance(
+        performer="Salut! Baroque",
+        title=c["title"],
+        date=datetime.fromisoformat(c["iso"]),
+        venue_name=c["venue"],
+        venue_address=lookup_venue_address(c["venue"]),
+        url=c["url"],
+        source="Salut! Baroque",
+        works=c["works"],
+    ) for c in chosen.values()]
 
 
 def _parse_salut_season(html: str) -> List[dict]:
     """Extract each concert's Sydney performance and programme from a season page."""
     soup = BeautifulSoup(html, "html.parser")
     title_tag = soup.find("title")
-    season = re.search(r"(\d{4})", title_tag.get_text() if title_tag else "")
+    season = (re.search(r"\b(\d{4})\s+Concert\s+(?:Series|Season)", soup.get_text(" "), re.I)
+              or re.search(r"(\d{4})", title_tag.get_text() if title_tag else ""))
     prefer = int(season.group(1)) if season else None
 
     concerts = []
-    headings = [h for h in soup.find_all("h3")
-                if re.match(r"\s*Concert\s+\d+\s*:", h.get_text())]
+    headings = [h for h in soup.find_all("h3") if _SALUT_HEADING.match(h.get_text())]
     for heading in headings:
-        title = re.sub(r"^\s*Concert\s+\d+\s*:\s*", "", heading.get_text(" ", strip=True))
+        title = _SALUT_HEADING.sub("", heading.get_text(" ", strip=True)).strip()
+        if not title:
+            following = heading.find_next("h3")
+            title = following.get_text(" ", strip=True) if following else ""
         paragraphs = []
         for el in heading.find_all_next(["p", "h3"]):
             if el.name == "h3":
-                if el in headings:
+                if el in headings or el.get_text(strip=True).lower() == "contact us":
                     break
                 continue
             paragraphs.append(el)
@@ -1010,11 +1030,15 @@ def _parse_salut_season(html: str) -> List[dict]:
         when, works = None, []
         for i, p in enumerate(paragraphs):
             text = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).replace(" ,", ",")
-            m = _SALUT_SYDNEY_LINE.match(text)
+            m = _SALUT_DATE_LINE.match(text)
             if m and not when:
-                weekday, day, month, year, hour, minute, ampm, venue = m.groups()
-                dt = (_date_for_weekday(weekday, day, month, year, prefer) if weekday
-                      else parse_date_flexible(f"{day} {month} {year or prefer}"))
+                label, weekday, day, month, year, hour, minute, ampm, venue = m.groups()
+                sydney = (label or "").lower() == "sydney" or (
+                    not label and weekday and not _SALUT_CANBERRA.search(venue))
+                dt = None
+                if sydney:
+                    dt = (_date_for_weekday(weekday, day, month, year, prefer) if weekday
+                          else parse_date_flexible(f"{day} {month} {year or prefer}"))
                 if dt:
                     h = int(hour) % 12 + (12 if ampm.lower() == "pm" else 0)
                     when = (dt.replace(hour=h, minute=int(minute or 0)),
@@ -1022,7 +1046,7 @@ def _parse_salut_season(html: str) -> List[dict]:
             if re.match(r"^Program\b", text) and i + 1 < len(paragraphs) and not works:
                 works = _salut_programme(paragraphs[i + 1])
 
-        if when:
+        if title and when:
             concerts.append({"title": title, "iso": when[0].isoformat(),
                              "venue": when[1], "works": works})
     return concerts
