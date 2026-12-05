@@ -8,28 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:41ed9558@matinee-finder
-DTSTAMP:20261026T225430Z
-LAST-MODIFIED:20261026T225430Z
-SEQUENCE:2
-DTSTART:20261204T080000Z
-DTEND:20261204T100000Z
-SUMMARY:Harry Potter and the Philosopher’s Stone In Concert - Sydney Symp
- hony Orchestra
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
- ouse\nConfirm details and book: https://www.sydneysymphony.com/events/harr
- y-potter-and-the-philosophers-stone-in-concert\nListing source: Sydney Sym
- phony Orchestra. Times and availability change - always confirm with the v
- enue.
-URL:https://www.sydneysymphony.com/events/harry-potter-and-the-philosophers
- -stone-in-concert
-CATEGORIES:film
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:6f94e24c@matinee-finder
 DTSTAMP:20261121T233705Z
 LAST-MODIFIED:20261121T233705Z
@@ -6122,6 +6100,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:c6982e1e@matinee-finder
+DTSTAMP:20261205T012510Z
+LAST-MODIFIED:20261205T012510Z
+SEQUENCE:0
+DTSTART:20270630T090000Z
+DTEND:20270630T110000Z
+SUMMARY:Liszt.en!: Giorgi Gigashvili
+LOCATION:The Great Synagogue\, 187A Elizabeth St\, Sydney NSW 2000\, Austra
+ lia
+DESCRIPTION:Live at Yours\nVenue: The Great Synagogue\nConfirm details and 
+ book: https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigash
+ vili\nListing source: City of Sydney What's On. Times and availability cha
+ nge - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigashvil
+ i
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:1475cbe3@matinee-finder
 DTSTAMP:20261101T063455Z
 LAST-MODIFIED:20261101T063455Z
@@ -6156,6 +6154,26 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
   Times and availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/joyce-yang-performs-prokofiev-202
  7
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d99065de@matinee-finder
+DTSTAMP:20261205T012510Z
+LAST-MODIFIED:20261205T012510Z
+SEQUENCE:0
+DTSTART:20270701T090000Z
+DTEND:20270701T110000Z
+SUMMARY:Liszt.en!: Giorgi Gigashvili
+LOCATION:The Great Synagogue\, 187A Elizabeth St\, Sydney NSW 2000\, Austra
+ lia
+DESCRIPTION:Live at Yours\nVenue: The Great Synagogue\nConfirm details and 
+ book: https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigash
+ vili\nListing source: City of Sydney What's On. Times and availability cha
+ nge - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigashvil
+ i
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

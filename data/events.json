@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T18:57:23",
- "generated_date": "2026-12-04",
+ "generated_at": "2026-12-05T12:25:10",
+ "generated_date": "2026-12-05",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 544,
-  "public": 521,
+  "total": 545,
+  "public": 522,
   "matinee": 171,
   "public_matinee": 148,
   "tba": 9,
@@ -373,7 +373,7 @@
    "status": "ok",
    "count": 216,
    "previous_count": 216,
-   "last_success": "2026-12-04T18:56:23",
+   "last_success": "2026-12-05T12:23:09",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 154,
    "previous_count": 154,
-   "last_success": "2026-12-04T18:56:32",
+   "last_success": "2026-12-05T12:23:46",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-04T18:57:01",
+   "last_success": "2026-12-05T12:23:50",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-04T18:57:16",
+   "last_success": "2026-12-05T12:23:54",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-04T18:57:16",
+   "last_success": "2026-12-05T12:24:50",
    "message": ""
   },
   {
@@ -413,79 +413,27 @@
    "status": "ok",
    "count": 86,
    "previous_count": 86,
-   "last_success": "2026-12-04T18:57:16",
+   "last_success": "2026-12-05T12:24:54",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 64,
+   "count": 66,
    "previous_count": 64,
-   "last_success": "2026-12-04T18:57:16",
+   "last_success": "2026-12-05T12:25:06",
    "message": ""
   },
   {
    "name": "Salut! Baroque",
    "status": "ok",
-   "count": 4,
-   "previous_count": 0,
-   "last_success": "2026-12-04T18:57:23",
+   "count": 8,
+   "previous_count": 4,
+   "last_success": "2026-12-05T12:25:10",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "41ed9558",
-   "title": "Harry Potter and the Philosopher’s Stone In Concert",
-   "raw_title": "Harry Potter and the Philosopher’s Stone In Concert",
-   "performer": "Sydney Symphony Orchestra",
-   "performer_group": "Sydney Symphony Orchestra",
-   "programme": null,
-   "composers": [
-    "John Williams"
-   ],
-   "works": [
-    {
-     "composer": "John Williams",
-     "work": "Harry Potter and the Philosopher’s Stone"
-    }
-   ],
-   "venue_name": "Concert Hall, Sydney Opera House",
-   "venue_group": "Sydney Opera House",
-   "venue_address": "Bennelong Point, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 18,
-    "on_line": true
-   },
-   "url": "https://www.sydneysymphony.com/events/harry-potter-and-the-philosophers-stone-in-concert",
-   "source": "Sydney Symphony Orchestra",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "start_utc": "20261204T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612041900,
-   "date_string": "Friday, 04 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 4,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "film"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-27T09:54:30",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 2,
-   "feed_format": 2
-  },
   {
    "id": "6f94e24c",
    "title": "Australian Ukulele Orchestra End of Year Concert and Jam",
@@ -16910,6 +16858,49 @@
    "feed_format": 2
   },
   {
+   "id": "c6982e1e",
+   "title": "Liszt.en!: Giorgi Gigashvili",
+   "raw_title": "Liszt.en!: Giorgi Gigashvili",
+   "performer": "Live at Yours",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [
+    "Liszt"
+   ],
+   "works": [],
+   "venue_name": "The Great Synagogue",
+   "venue_group": "Other venues",
+   "venue_address": "187A Elizabeth St, Sydney NSW 2000, Australia",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigashvili",
+   "source": "City of Sydney What's On",
+   "date": "2027-06-30",
+   "time": "19:00",
+   "start_utc": "20270630T090000Z",
+   "time_confirmed": true,
+   "sort_key": 202706301900,
+   "date_string": "Wednesday, 30 June 2027",
+   "time_string": "7:00 PM",
+   "month_key": "2027-06",
+   "month_label": "June 2027",
+   "weekday": 2,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-05T12:25:10",
+   "first_seen": "2026-12-05T12:25:10",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "1475cbe3",
    "title": "Richard Tognetti Directs Mozart",
    "raw_title": "Richard Tognetti Directs Mozart",
@@ -17035,6 +17026,49 @@
    "last_changed": "2026-10-10T16:43:13",
    "first_seen": "2026-08-20T05:07:46",
    "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "d99065de",
+   "title": "Liszt.en!: Giorgi Gigashvili",
+   "raw_title": "Liszt.en!: Giorgi Gigashvili",
+   "performer": "Live at Yours",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [
+    "Liszt"
+   ],
+   "works": [],
+   "venue_name": "The Great Synagogue",
+   "venue_group": "Other venues",
+   "venue_address": "187A Elizabeth St, Sydney NSW 2000, Australia",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/liszten-giorgi-gigashvili",
+   "source": "City of Sydney What's On",
+   "date": "2027-07-01",
+   "time": "19:00",
+   "start_utc": "20270701T090000Z",
+   "time_confirmed": true,
+   "sort_key": 202707011900,
+   "date_string": "Thursday, 01 July 2027",
+   "time_string": "7:00 PM",
+   "month_key": "2027-07",
+   "month_label": "July 2027",
+   "weekday": 3,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-05T12:25:10",
+   "first_seen": "2026-12-05T12:25:10",
+   "sequence": 0,
    "feed_format": 2
   },
   {
