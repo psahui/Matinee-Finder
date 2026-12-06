@@ -8,69 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:6f94e24c@matinee-finder
-DTSTAMP:20261121T233705Z
-LAST-MODIFIED:20261121T233705Z
-SEQUENCE:0
-DTSTART:20261205T030000Z
-DTEND:20261205T050000Z
-SUMMARY:Australian Ukulele Orchestra End of Year Concert and Jam
-LOCATION:Club Willoughby\, Club Willoughby\, Crabbes Avenue\, North Willoug
- hby NSW\, Australia
-DESCRIPTION:Australian Ukulele Orchestra\nVenue: Club Willoughby\nConfirm d
- etails and book: https://whatson.cityofsydney.nsw.gov.au/events/australian
- -ukulele-orchestra-end-of-year-concert-and-jam\nListing source: City of Sy
- dney What's On. Times and availability change - always confirm with the ve
- nue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/australian-ukulele-orche
- stra-end-of-year-concert-and-jam
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:c12af4be@matinee-finder
-DTSTAMP:20261026T225430Z
-LAST-MODIFIED:20261026T225430Z
-SEQUENCE:2
-DTSTART:20261205T030000Z
-DTEND:20261205T050000Z
-SUMMARY:Harry Potter and the Philosopher’s Stone In Concert - Sydney Symp
- hony Orchestra
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
- ouse\nConfirm details and book: https://www.sydneysymphony.com/events/harr
- y-potter-and-the-philosophers-stone-in-concert\nListing source: Sydney Sym
- phony Orchestra. Times and availability change - always confirm with the v
- enue.
-URL:https://www.sydneysymphony.com/events/harry-potter-and-the-philosophers
- -stone-in-concert
-CATEGORIES:film
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:00e4248c@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20261205T050000Z
-DTEND:20261205T070000Z
-SUMMARY:SPAIN: SONG\, PASSION AND FLAMENCO
-LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
- 0
-DESCRIPTION:Sydney Opera House\nVenue: Utzon Room\, Sydney Opera House\nCon
- firm details and book: https://www.sydneyoperahouse.com/classical-music/sp
- ain-song-passion-and-flamenco\nListing source: Sydney Opera House. Times a
- nd availability change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/classical-music/spain-song-passion-and
- -flamenco
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:7c51ecf2@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
