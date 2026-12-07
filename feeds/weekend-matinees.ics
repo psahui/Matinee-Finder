@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:7c51ecf2@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:North Sydney Symphony Orchestra in Concert
-LOCATION:North Sydney Girls High School\, 365 Pacific Hwy\, Crows Nest NSW 
- 2065
-DESCRIPTION:North Sydney Symphony Orchestra\nVenue: North Sydney Girls High
-  School\nConfirm details and book: https://www.nsso.org.au/concerts\nListi
- ng source: North Sydney Symphony. Times and availability change - always c
- onfirm with the venue.
-URL:https://www.nsso.org.au/concerts
-CATEGORIES:film
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:aada6ecd@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -988,6 +969,27 @@ DESCRIPTION:Sydney Opera House\nVenue: Studio\, Sydney Opera House\nConfirm
  incent\nListing source: Sydney Opera House. Times and availability change 
  - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/classical-music/mark-vincent
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0c62deae@matinee-finder
+DTSTAMP:20261207T004103Z
+LAST-MODIFIED:20261207T004103Z
+SEQUENCE:0
+DTSTART:20270501T040000Z
+DTEND:20270501T060000Z
+SUMMARY:The Sydney Symphony Performs Beethoven’s Fifth Symphony in Orange
+  - Sydney Symphony Orchestra
+LOCATION:Orange Civic Theatre\, Sydney\, NSW
+DESCRIPTION:Sydney Symphony Orchestra\nVenue: Orange Civic Theatre\nConfirm
+  details and book: https://www.sydneysymphony.com/events/the-sydney-sympho
+ ny-performs-beethovens-fifth-symphony-in-orange\nListing source: Sydney Sy
+ mphony Orchestra. Times and availability change - always confirm with the 
+ venue.
+URL:https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beet
+ hovens-fifth-symphony-in-orange
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED

@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-06T11:35:08",
- "generated_date": "2026-12-06",
+ "generated_at": "2026-12-07T11:41:03",
+ "generated_date": "2026-12-07",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 537,
@@ -153,7 +153,6 @@
    "Australian Brandenburg Orchestra",
    "Australian Chamber Orchestra",
    "Musica Viva Australia",
-   "North Sydney Symphony Orchestra",
    "Omega Ensemble",
    "Opera Australia",
    "Pinchgut Opera",
@@ -166,7 +165,6 @@
   ],
   "venues": [
    "City Recital Hall",
-   "North Sydney venues",
    "Queen Victoria Building",
    "St James' Church",
    "Sydney Opera House",
@@ -359,7 +357,6 @@
   "sources": [
    "City Recital Hall",
    "City of Sydney What's On",
-   "North Sydney Symphony",
    "Salut! Baroque",
    "Sydney Opera House",
    "Sydney Symphony Orchestra",
@@ -371,17 +368,17 @@
   {
    "name": "Sydney Symphony Orchestra",
    "status": "ok",
-   "count": 216,
+   "count": 212,
    "previous_count": 216,
-   "last_success": "2026-12-06T11:34:11",
+   "last_success": "2026-12-07T11:39:45",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
-   "count": 154,
+   "count": 152,
    "previous_count": 154,
-   "last_success": "2026-12-06T11:34:51",
+   "last_success": "2026-12-07T11:40:18",
    "message": ""
   },
   {
@@ -389,7 +386,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-06T11:34:51",
+   "last_success": "2026-12-07T11:40:23",
    "message": ""
   },
   {
@@ -397,7 +394,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-06T11:35:00",
+   "last_success": "2026-12-07T11:40:26",
    "message": ""
   },
   {
@@ -405,7 +402,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-06T11:35:00",
+   "last_success": "2026-12-07T11:40:37",
    "message": ""
   },
   {
@@ -413,15 +410,15 @@
    "status": "ok",
    "count": 86,
    "previous_count": 86,
-   "last_success": "2026-12-06T11:35:00",
+   "last_success": "2026-12-07T11:40:41",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 66,
+   "count": 62,
    "previous_count": 66,
-   "last_success": "2026-12-06T11:35:00",
+   "last_success": "2026-12-07T11:40:51",
    "message": ""
   },
   {
@@ -429,56 +426,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-06T11:35:07",
+   "last_success": "2026-12-07T11:41:02",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "7c51ecf2",
-   "title": "North Sydney Symphony Orchestra in Concert",
-   "raw_title": "North Sydney Symphony Orchestra in Concert",
-   "performer": "North Sydney Symphony Orchestra",
-   "performer_group": "North Sydney Symphony Orchestra",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "North Sydney Girls High School",
-   "venue_group": "North Sydney venues",
-   "venue_address": "365 Pacific Hwy, Crows Nest NSW 2065",
-   "region": "sydney",
-   "metro": {
-    "station": "Crows Nest",
-    "minutes": 15,
-    "on_line": true
-   },
-   "url": "https://www.nsso.org.au/concerts",
-   "source": "North Sydney Symphony",
-   "date": "2026-12-06",
-   "time": "14:30",
-   "start_utc": "20261206T033000Z",
-   "time_confirmed": true,
-   "sort_key": 202612061430,
-   "date_string": "Sunday, 06 December 2026",
-   "time_string": "2:30 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 6,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_early",
-   "access": "public",
-   "formats": [
-    "film"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 1,
-   "feed_format": 2
-  },
   {
    "id": "66756dee",
    "title": "Bach's Christmas Oratorio",
@@ -13141,6 +13093,59 @@
    "last_changed": "2026-10-10T16:43:13",
    "first_seen": "2026-09-22T08:18:09",
    "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "0c62deae",
+   "title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Orange",
+   "raw_title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Orange",
+   "performer": "Sydney Symphony Orchestra",
+   "performer_group": "Sydney Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Reinecke",
+    "Beethoven"
+   ],
+   "works": [
+    {
+     "composer": "Reinecke",
+     "work": "Flute Concerto"
+    },
+    {
+     "composer": "Beethoven",
+     "work": "Symphony No.5"
+    }
+   ],
+   "venue_name": "Orange Civic Theatre",
+   "venue_group": "Other venues",
+   "venue_address": "Sydney, NSW",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beethovens-fifth-symphony-in-orange",
+   "source": "Sydney Symphony Orchestra",
+   "date": "2027-05-01",
+   "time": "14:00",
+   "start_utc": "20270501T040000Z",
+   "time_confirmed": true,
+   "sort_key": 202705011400,
+   "date_string": "Saturday, 01 May 2027",
+   "time_string": "2:00 PM",
+   "month_key": "2027-05",
+   "month_label": "May 2027",
+   "weekday": 5,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_early",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-07T11:41:03",
+   "first_seen": "2026-12-07T11:41:03",
+   "sequence": 0,
    "feed_format": 2
   },
   {
