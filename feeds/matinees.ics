@@ -314,6 +314,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:7f910127@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270123T030000Z
+DTEND:20270123T050000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:76e770eb@matinee-finder
 DTSTAMP:20261130T005448Z
 LAST-MODIFIED:20261130T005448Z
@@ -348,6 +367,44 @@ DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera
 URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/great-oper
  a-hits-2027
 CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:b1f79f64@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270124T030000Z
+DTEND:20270124T050000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:65315223@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270125T020000Z
+DTEND:20270125T040000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
+CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -568,6 +625,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e6915d7d@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270218T030000Z
+DTEND:20270218T050000Z
+SUMMARY:The Music of Hans Zimmer vs John Williams
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Contemporary Music\nVenue: Concert Hall\, Sydney Opera House\nC
+ onfirm details and book: https://www.sydneyoperahouse.com/contemporary-mus
+ ic/music-hans-zimmer-vs-john-williams\nListing source: Sydney Opera House.
+  Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/contemporary-music/music-hans-zimmer-v
+ s-john-williams
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:7eb0c7ad@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -638,6 +715,25 @@ DESCRIPTION:Utzon Music\nVenue: Utzon Room\, Sydney Opera House\nConfirm de
  i\nListing source: Sydney Opera House. Times and availability change - alw
  ays confirm with the venue.
 URL:https://www.sydneyoperahouse.com/utzon-music/filippo-gorini
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:47ea1ad6@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270222T020000Z
+DTEND:20270222T040000Z
+SUMMARY:ENCORE
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Contemporary Music\nVenue: Concert Hall\, Sydney Opera House\nC
+ onfirm details and book: https://www.sydneyoperahouse.com/contemporary-mus
+ ic/encore\nListing source: Sydney Opera House. Times and availability chan
+ ge - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/contemporary-music/encore
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -935,6 +1031,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b39c2c6a@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270327T040000Z
+DTEND:20270327T060000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:2793c374@matinee-finder
 DTSTAMP:20261130T005448Z
 LAST-MODIFIED:20261130T005448Z
@@ -948,6 +1063,44 @@ DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
  pop-up\nListing source: City of Sydney What's On. Times and availability c
  hange - always confirm with the venue.
 URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:17091591@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270328T030000Z
+DTEND:20270328T050000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:5914cd2f@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270329T020000Z
+DTEND:20270329T040000Z
+SUMMARY:Interstellar Live
+LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
+ 000
+DESCRIPTION:Cinema\nVenue: Concert Hall\, Sydney Opera House\nConfirm detai
+ ls and book: https://www.sydneyoperahouse.com/cinema/interstellar-live\nLi
+ sting source: Sydney Opera House. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.sydneyoperahouse.com/cinema/interstellar-live
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
@@ -1133,9 +1286,9 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:dadb7e25@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:2
 DTSTART:20270501T040000Z
 DTEND:20270501T060000Z
 SUMMARY:Mark Vincent
@@ -1145,7 +1298,7 @@ DESCRIPTION:Sydney Opera House\nVenue: Studio\, Sydney Opera House\nConfirm
  incent\nListing source: Sydney Opera House. Times and availability change 
  - always confirm with the venue.
 URL:https://www.sydneyoperahouse.com/classical-music/mark-vincent
-CATEGORIES:concert
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1640,6 +1793,46 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:ead8be46@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270722T020000Z
+DTEND:20270722T040000Z
+SUMMARY:The Pirates of Penzance - Opera Australia
+LOCATION:Joan Sutherland Theatre\, Sydney Opera House\, Bennelong Point\, S
+ ydney NSW 2000
+DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/opera-au
+ stralia/2027-season/pirates-penzance\nListing source: Sydney Opera House. 
+ Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/pirates-pe
+ nzance
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:ad613e5e@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270724T020000Z
+DTEND:20270724T040000Z
+SUMMARY:The Pirates of Penzance - Opera Australia
+LOCATION:Joan Sutherland Theatre\, Sydney Opera House\, Bennelong Point\, S
+ ydney NSW 2000
+DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/opera-au
+ stralia/2027-season/pirates-penzance\nListing source: Sydney Opera House. 
+ Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/pirates-pe
+ nzance
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:57f80ff2@matinee-finder
 DTSTAMP:20261130T005448Z
 LAST-MODIFIED:20261130T005448Z
@@ -1673,6 +1866,26 @@ DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-hig
  hland-cathedral/
 CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:210cdb34@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270728T023000Z
+DTEND:20270728T043000Z
+SUMMARY:The Pirates of Penzance - Opera Australia
+LOCATION:Joan Sutherland Theatre\, Sydney Opera House\, Bennelong Point\, S
+ ydney NSW 2000
+DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/opera-au
+ stralia/2027-season/pirates-penzance\nListing source: Sydney Opera House. 
+ Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/pirates-pe
+ nzance
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -1749,6 +1962,26 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
  Times and availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/tchaikovskys-violin-concerto-2027
 CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:0c8bd823@matinee-finder
+DTSTAMP:20261208T061918Z
+LAST-MODIFIED:20261208T061918Z
+SEQUENCE:0
+DTSTART:20270804T020000Z
+DTEND:20270804T040000Z
+SUMMARY:The Pirates of Penzance - Opera Australia
+LOCATION:Joan Sutherland Theatre\, Sydney Opera House\, Bennelong Point\, S
+ ydney NSW 2000
+DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera 
+ House\nConfirm details and book: https://www.sydneyoperahouse.com/opera-au
+ stralia/2027-season/pirates-penzance\nListing source: Sydney Opera House. 
+ Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/opera-australia/2027-season/pirates-pe
+ nzance
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
