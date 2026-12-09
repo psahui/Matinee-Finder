@@ -1,0 +1,7 @@
+{
+  "name": "matinee-finder",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  // No bindings, no secrets, no storage: the server only reads the public events.json.
+  "vars": { "EVENTS_URL": "https://matinees.petersahui.com/data/events.json" }
+}
