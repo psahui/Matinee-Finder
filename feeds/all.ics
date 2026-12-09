@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:66756dee@matinee-finder
-DTSTAMP:20261101T063455Z
-LAST-MODIFIED:20261101T063455Z
-SEQUENCE:0
-DTSTART:20261208T073000Z
-DTEND:20261208T093000Z
-SUMMARY:Bach's Christmas Oratorio - Australian Chamber Orchestra
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Australian Chamber Orchestra\nVenue: City Recital Hall\nConfirm
-  details and book: https://www.cityrecitalhall.com/whats-on/events/bachs-c
- hristmas-oratorio/\nListing source: City Recital Hall. Times and availabil
- ity change - always confirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/bachs-christmas-oratori
- o/
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:c18b2e9e@matinee-finder
 DTSTAMP:20261113T235449Z
 LAST-MODIFIED:20261113T235449Z

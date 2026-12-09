@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T17:19:18",
- "generated_date": "2026-12-08",
+ "generated_at": "2026-12-09T14:55:32",
+ "generated_date": "2026-12-09",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 577,
-  "public": 553,
+  "total": 576,
+  "public": 552,
   "matinee": 181,
   "public_matinee": 157,
   "tba": 9,
@@ -370,16 +370,16 @@
    "name": "Sydney Symphony Orchestra",
    "status": "ok",
    "count": 213,
-   "previous_count": 212,
-   "last_success": "2026-12-08T17:15:54",
+   "previous_count": 213,
+   "last_success": "2026-12-09T14:55:25",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
    "count": 190,
-   "previous_count": 152,
-   "last_success": "2026-12-08T17:17:50",
+   "previous_count": 190,
+   "last_success": "2026-12-09T14:55:25",
    "message": ""
   },
   {
@@ -387,7 +387,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-08T17:17:54",
+   "last_success": "2026-12-09T14:55:29",
    "message": ""
   },
   {
@@ -395,7 +395,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-08T17:17:57",
+   "last_success": "2026-12-09T14:55:32",
    "message": ""
   },
   {
@@ -403,7 +403,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-08T17:18:52",
+   "last_success": "2026-12-09T14:55:32",
    "message": ""
   },
   {
@@ -411,15 +411,15 @@
    "status": "ok",
    "count": 86,
    "previous_count": 86,
-   "last_success": "2026-12-08T17:18:56",
+   "last_success": "2026-12-09T14:55:32",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
    "count": 64,
-   "previous_count": 62,
-   "last_success": "2026-12-08T17:19:07",
+   "previous_count": 64,
+   "last_success": "2026-12-09T14:55:32",
    "message": ""
   },
   {
@@ -427,63 +427,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-08T17:19:18",
+   "last_success": "2026-12-09T14:55:32",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "66756dee",
-   "title": "Bach's Christmas Oratorio",
-   "raw_title": "Bach's Christmas Oratorio",
-   "performer": "Australian Chamber Orchestra",
-   "performer_group": "Australian Chamber Orchestra",
-   "programme": null,
-   "composers": [
-    "Bach"
-   ],
-   "works": [
-    {
-     "composer": "Bach",
-     "work": "Christmas Oratorio, BWV428"
-    }
-   ],
-   "venue_name": "City Recital Hall",
-   "venue_group": "City Recital Hall",
-   "venue_address": "2 Angel Pl, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 5,
-    "on_line": true
-   },
-   "url": "https://www.cityrecitalhall.com/whats-on/events/bachs-christmas-oratorio/",
-   "source": "City Recital Hall",
-   "date": "2026-12-08",
-   "time": "18:30",
-   "start_utc": "20261208T073000Z",
-   "time_confirmed": true,
-   "sort_key": 202612081830,
-   "date_string": "Tuesday, 08 December 2026",
-   "time_string": "6:30 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 1,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "twilight",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T17:34:55",
-   "first_seen": "2026-11-01T17:34:55",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "c18b2e9e",
    "title": "Gathering of voices - end of year choral performance",
