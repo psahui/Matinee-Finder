@@ -345,13 +345,54 @@ def _soh_listing_cards(fetcher: Fetcher, listing_url: str) -> List[dict]:
         title = link.get_text(strip=True)
         if not href or not title:
             continue
-        lines = [t.strip() for t in card.get_text("\n").split("\n") if t.strip()]
-        venue = lines[-1] if lines else "Sydney Opera House"
+        # The card's venue box can be empty (an off-site church concert).
+        # Taking the card's last text line then picked up the date instead,
+        # and "4 Jun 2027" was published as a venue. Empty stays empty; the
+        # event page supplies the venue in that case.
+        box = card.select_one(".card__venue")
+        if box is not None:
+            venue = box.get_text(" ", strip=True)
+        else:
+            lines = [t.strip() for t in card.get_text("\n").split("\n") if t.strip()]
+            venue = lines[-1] if lines else ""
         if "streamline" in venue.lower():   # icon alt-text noise
-            venue = "Sydney Opera House"
+            venue = ""
         page_cards.append({"href": href, "title": title, "venue": venue})
     fetcher.store(listing_url, {"cards": page_cards})
     return page_cards
+
+
+_SOH_DATE_LIKE = re.compile(r"^\d{1,2}\b.*\b(?:19|20)\d{2}$")
+
+
+def _soh_jsonld_events(soup: BeautifulSoup) -> List[dict]:
+    """The schema.org Event nodes of an Opera House event page."""
+    nodes = []
+    for script in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(script.string)
+        except (ValueError, TypeError):
+            continue
+        graph = data.get("@graph", [data]) if isinstance(data, dict) else []
+        nodes += [n for n in graph if isinstance(n, dict) and n.get("@type") == "Event"]
+    return nodes
+
+
+def _soh_jsonld_venue(nodes: List[dict]) -> str:
+    """
+    Venue name from an event page's JSON-LD. Off-site events give it as a
+    list with the site name tacked on - ["St James Church", "King Street -
+    Sydney Opera House"] - so that suffix is dropped and the parts joined.
+    """
+    for node in nodes:
+        location = node.get("location")
+        name = location.get("name") if isinstance(location, dict) else None
+        parts = name if isinstance(name, list) else [name] if name else []
+        parts = [re.sub(r"\s*-\s*Sydney Opera House$", "", str(p)).strip() for p in parts]
+        joined = ", ".join(p for p in parts if p)
+        if joined:
+            return joined
+    return ""
 
 
 def scrape_sydney_opera_house(fetcher: Fetcher) -> List[Performance]:
@@ -397,33 +438,37 @@ def scrape_sydney_opera_house(fetcher: Fetcher) -> List[Performance]:
 
     performances: List[Performance] = []
     for title, url, venue_name in cards:
+        if _SOH_DATE_LIKE.match(venue_name):    # a date read as a venue by an
+            venue_name = ""                     # older listing parse (cached)
         cached = fetcher.cached(url, fetcher.tier_for_event(None))
+        # A card with no venue needs the page's own venue, which pages cached
+        # before it was recorded lack: refetch those once (never offline).
+        if (cached is not None and not venue_name and "venue" not in cached
+                and not fetcher.offline):
+            cached = None
         if cached is not None:
             result = cached
         else:
             html = fetcher.get(url)
             soup = BeautifulSoup(html, "html.parser")
             text = soup.get_text(" ", strip=True)
+            nodes = _soh_jsonld_events(soup)
 
             dts = extract_explicit_datetimes(text)
             if not dts:
-                for script in soup.find_all("script", type="application/ld+json"):
-                    try:
-                        data = json.loads(script.string)
-                    except (ValueError, TypeError):
-                        continue
-                    graph = data.get("@graph", [data]) if isinstance(data, dict) else []
-                    for node in graph:
-                        if isinstance(node, dict) and node.get("@type") == "Event":
-                            dt = parse_iso_datetime(node.get("startDate", ""), assume_utc=True)
-                            if dt:
-                                dts.append(dt)
-            result = {"datetimes": [d.isoformat() for d in dts]}
+                for node in nodes:
+                    dt = parse_iso_datetime(node.get("startDate", ""), assume_utc=True)
+                    if dt:
+                        dts.append(dt)
+            result = {"datetimes": [d.isoformat() for d in dts],
+                      "venue": _soh_jsonld_venue(nodes)}
             fetcher.store(url, result)
 
         dts = [datetime.fromisoformat(s) for s in result.get("datetimes", [])]
         if not dts:
             continue
+        if not venue_name:
+            venue_name = result.get("venue") or "Sydney Opera House"
 
         # Presenter from the URL path, e.g. /australian-chamber-orchestra/...
         parts = [p for p in url.replace(base, "").split("/") if p]
@@ -567,12 +612,16 @@ def scrape_the_concourse(fetcher: Fetcher) -> List[Performance]:
         if title.isupper():
             title = title.title()
 
+        # "Ensemble: Concert" or "Ensemble 2027 – Concert". The Concourse
+        # uses either separator; reading only the colon left every 2027
+        # Willoughby Symphony concert credited to "Various artists".
         performer = "Various artists"
-        if ":" in title:
-            prefix = title.split(":", 1)[0]
+        parts = re.split(r":|\s[–—-]\s", title, maxsplit=1)
+        if len(parts) == 2:
+            prefix = re.sub(r"\s+(?:19|20)\d{2}$", "", parts[0].strip())
             if re.search(r"orchestra|symphony|philharmonia|society|choir|ensemble|quartet|band",
                          prefix, re.IGNORECASE):
-                performer = prefix.strip()
+                performer = prefix
 
         for iso in result.get("datetimes", []):
             performances.append(Performance(

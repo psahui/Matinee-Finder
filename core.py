@@ -23,7 +23,7 @@ The two things most worth understanding before editing:
 
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Tuple
 import hashlib
 import json
 import re
@@ -72,6 +72,7 @@ VENUE_ADDRESSES = {
     'city recital hall': '2 Angel Pl, Sydney NSW 2000',
     "st james' church": "173 King St, Sydney NSW 2000",
     "st james'": "173 King St, Sydney NSW 2000",
+    'st james church, king st': "173 King St, Sydney NSW 2000",
     'state theatre': '49 Market St, Sydney NSW 2000',
     'the concourse': '409 Victoria Ave, Chatswood NSW 2067',
     'verbrugghen hall': 'Sydney Conservatorium of Music, Macquarie St, Sydney NSW 2000',
@@ -437,13 +438,30 @@ def suppress_unconfirmed_duplicates(performances: List[Performance]) -> List[Per
     Drop "Time TBA" entries when another source has the same concert on the
     same day with a confirmed time. The Willoughby Symphony site often omits
     times that The Concourse publishes exactly; the timed entry should win.
-    """
-    def day_key(perf: Performance) -> str:
-        venue_norm = re.sub(r'[^a-z0-9]+', ' ', perf.venue_name.lower()).strip()
-        return f"{normalize_title(perf.title)}|{perf.date.strftime('%Y-%m-%d')}|{venue_norm}"
 
-    confirmed = {day_key(p) for p in performances if p.time_known}
-    return [p for p in performances if p.time_known or day_key(p) not in confirmed]
+    The two sources word titles differently: Willoughby's own "Fate" is The
+    Concourse's "Willoughby Symphony Orchestra 2027 – Fate". An exact title
+    match missed every such pair and listed each concert twice. So at the
+    same venue on the same day, a TBA entry is a duplicate when every word
+    of its title appears in a timed entry's title. Different concerts on one
+    day ("Firebird for Families" beside "Carmina Burana") still both stand.
+    """
+    def day_venue(perf: Performance) -> str:
+        venue_norm = re.sub(r'[^a-z0-9]+', ' ', perf.venue_name.lower()).strip()
+        return f"{perf.date.strftime('%Y-%m-%d')}|{venue_norm}"
+
+    timed: Dict[str, List[Tuple[str, set]]] = {}
+    for p in performances:
+        if p.time_known:
+            timed.setdefault(day_venue(p), []).append(
+                (normalize_title(p.title), _title_tokens(p.title)))
+
+    def has_timed_twin(perf: Performance) -> bool:
+        exact, mine = normalize_title(perf.title), _title_tokens(perf.title)
+        return any(exact == t_exact or (mine and mine <= t_tokens)
+                   for t_exact, t_tokens in timed.get(day_venue(perf), []))
+
+    return [p for p in performances if p.time_known or not has_timed_twin(p)]
 
 
 _TITLE_FILLER = {"the", "a", "an", "of", "and", "in", "with", "by", "ft", "feat",
