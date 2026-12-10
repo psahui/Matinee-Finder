@@ -8,66 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:c18b2e9e@matinee-finder
-DTSTAMP:20261113T235449Z
-LAST-MODIFIED:20261113T235449Z
-SEQUENCE:0
-DTSTART:20261209T063000Z
-DTEND:20261209T083000Z
-SUMMARY:Gathering of voices - end of year choral performance
-LOCATION:Green Square Public School and Community Spaces\, Green Square Pub
- lic School and Community Spaces\, Zetland Avenue\, Zetland NSW\, Australia
-DESCRIPTION:City of Sydney\nVenue: Green Square Public School and Community
-  Spaces\nConfirm details and book: https://whatson.cityofsydney.nsw.gov.au
- /events/gathering-of-voices-end-of-year-choral-performance\nListing source
- : City of Sydney What's On. Times and availability change - always confirm
-  with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/gathering-of-voices-end-
- of-year-choral-performance
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:bab066ab@matinee-finder
-DTSTAMP:20261101T063455Z
-LAST-MODIFIED:20261101T063455Z
-SEQUENCE:0
-DTSTART:20261209T073000Z
-DTEND:20261209T093000Z
-SUMMARY:Bach's Christmas Oratorio - Australian Chamber Orchestra
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Australian Chamber Orchestra\nVenue: City Recital Hall\nConfirm
-  details and book: https://www.cityrecitalhall.com/whats-on/events/bachs-c
- hristmas-oratorio/\nListing source: City Recital Hall. Times and availabil
- ity change - always confirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/bachs-christmas-oratori
- o/
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:47a88260@matinee-finder
-DTSTAMP:20261202T152017Z
-LAST-MODIFIED:20261202T152017Z
-SEQUENCE:0
-DTSTART:20261209T090000Z
-DTEND:20261209T110000Z
-SUMMARY:Handel’s Messiah - Sydney Philharmonia Choirs
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
- House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
- hilharmonia-choirs/2026-season/handels-messiah\nListing source: Sydney Ope
- ra House. Times and availability change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season
- /handels-messiah
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:189add81@matinee-finder
 DTSTAMP:20261101T063455Z
 LAST-MODIFIED:20261101T063455Z
@@ -835,13 +775,13 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:418d9658@matinee-finder
-DTSTAMP:20261202T152017Z
-LAST-MODIFIED:20261202T152017Z
+UID:1f9ca74e@matinee-finder
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
 SEQUENCE:0
 DTSTART:20270114T083000Z
 DTEND:20270114T103000Z
-SUMMARY:Today In Our Memories – A Jazz Concert
+SUMMARY:Today In Our Memories – Jazz Concert
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
 DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
  ails and book: https://www.theconcourse.com.au/event/today-in-our-memories
@@ -2579,17 +2519,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:8ec27db4@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270220T080000Z
 DTEND:20270220T100000Z
 SUMMARY:Willoughby Symphony Orchestra 2027 – Fate
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-2027-fate/\nListing source: The Concourse. Times and availability
-  change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-2027-fate/\nListing source: The Concourse. Times an
+ d availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-202
  7-fate/
 CATEGORIES:concert
@@ -2640,17 +2580,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e54cad4c@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270221T030000Z
 DTEND:20270221T050000Z
 SUMMARY:Willoughby Symphony Orchestra 2027 – Fate
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-2027-fate/\nListing source: The Concourse. Times and availability
-  change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-2027-fate/\nListing source: The Concourse. Times an
+ d availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-202
  7-fate/
 CATEGORIES:concert
@@ -5536,17 +5476,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:fc91421e@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270516T040000Z
 DTEND:20270516T060000Z
 SUMMARY:Willoughby Symphony Orchestra – Sea And Stars
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-sea-and-stars/\nListing source: The Concourse. Times and availabi
- lity change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-sea-and-stars/\nListing source: The Concourse. Time
+ s and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-sea
  -and-stars/
 CATEGORIES:concert
@@ -5708,18 +5648,40 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:a91c4ba7@matinee-finder
-DTSTAMP:20261122T235315Z
-LAST-MODIFIED:20261122T235315Z
+UID:31e0ce06@matinee-finder
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:0
+DTSTART:20270603T093000Z
+DTEND:20270603T113000Z
+SUMMARY:The Sydney Symphony performs Beethoven’s Fifth Symphony in Wagga 
+ Wagga - Sydney Symphony Orchestra
+LOCATION:Wagga Wagga Civic Theatre\, Sydney\, NSW
+DESCRIPTION:Sydney Symphony Orchestra\nVenue: Wagga Wagga Civic Theatre\nCo
+ nfirm details and book: https://www.sydneysymphony.com/events/the-sydney-s
+ ymphony-performs-beethovens-fifth-symphony-in-wagga-wagga\nListing source:
+  Sydney Symphony Orchestra. Times and availability change - always confirm
+  with the venue.
+URL:https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beet
+ hovens-fifth-symphony-in-wagga-wagga
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:12f457a4@matinee-finder
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
 SEQUENCE:0
 DTSTART:20270604T090000Z
 DTEND:20270604T110000Z
 SUMMARY:Sacred Echo: Leipzig Tour Concert - Sydney Philharmonia Choirs
-LOCATION:4 Jun 2027\, Sydney\, NSW
-DESCRIPTION:Sydney Philharmonia Choirs\nVenue: 4 Jun 2027\nConfirm details 
- and book: https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027
- -season/sacred-echo-leipzig-tour-concert\nListing source: Sydney Opera Hou
- se. Times and availability change - always confirm with the venue.
+LOCATION:St James Church\, King Street\, 173 King St\, Sydney NSW 2000
+DESCRIPTION:Sydney Philharmonia Choirs\nVenue: St James Church\, King Stree
+ t\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-philh
+ armonia-choirs/2027-season/sacred-echo-leipzig-tour-concert\nListing sourc
+ e: Sydney Opera House. Times and availability change - always confirm with
+  the venue.
 URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2027-season
  /sacred-echo-leipzig-tour-concert
 CATEGORIES:concert
@@ -7061,17 +7023,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:e05bd198@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270724T070000Z
 DTEND:20270724T090000Z
 SUMMARY:Willoughby Symphony Orchestra – Highland Cathedral
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-highland-cathedral/\nListing source: The Concourse. Times and ava
- ilability change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-highland-cathedral/\nListing source: The Concourse.
+  Times and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-hig
  hland-cathedral/
 CATEGORIES:concert
@@ -7099,17 +7061,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:99c1a023@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270725T040000Z
 DTEND:20270725T060000Z
 SUMMARY:Willoughby Symphony Orchestra – Highland Cathedral
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-highland-cathedral/\nListing source: The Concourse. Times and ava
- ilability change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-highland-cathedral/\nListing source: The Concourse.
+  Times and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-hig
  hland-cathedral/
 CATEGORIES:concert
@@ -7879,17 +7841,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:07301c0f@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270814T070000Z
 DTEND:20270814T090000Z
 SUMMARY:Willoughby Symphony Orchestra – Opera Gala
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-opera-gala/\nListing source: The Concourse. Times and availabilit
- y change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-opera-gala/\nListing source: The Concourse. Times a
+ nd availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-ope
  ra-gala/
 CATEGORIES:concert
@@ -7955,17 +7917,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:7fcafb43@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270815T040000Z
 DTEND:20270815T060000Z
 SUMMARY:Willoughby Symphony Orchestra – Opera Gala
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-opera-gala/\nListing source: The Concourse. Times and availabilit
- y change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-opera-gala/\nListing source: The Concourse. Times a
+ nd availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-ope
  ra-gala/
 CATEGORIES:concert
@@ -8890,17 +8852,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:ea0ee4fd@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270925T090000Z
 DTEND:20270925T110000Z
 SUMMARY:Willoughby Symphony Orchestra – Pines Of Rome
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-pines-of-rome/\nListing source: The Concourse. Times and availabi
- lity change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-pines-of-rome/\nListing source: The Concourse. Time
+ s and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-pin
  es-of-rome/
 CATEGORIES:concert
@@ -8909,17 +8871,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:eb70ce98@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20270926T040000Z
 DTEND:20270926T060000Z
 SUMMARY:Willoughby Symphony Orchestra – Pines Of Rome
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-pines-of-rome/\nListing source: The Concourse. Times and availabi
- lity change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-pines-of-rome/\nListing source: The Concourse. Time
+ s and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-pin
  es-of-rome/
 CATEGORIES:concert
@@ -9607,17 +9569,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:f62dd1b7@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20271106T080000Z
 DTEND:20271106T100000Z
 SUMMARY:Willoughby Symphony Orchestra – Carmina Burana
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-carmina-burana/\nListing source: The Concourse. Times and availab
- ility change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-carmina-burana/\nListing source: The Concourse. Tim
+ es and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-car
  mina-burana/
 CATEGORIES:concert
@@ -9626,17 +9588,17 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5e5e5e1d@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+DTSTAMP:20261210T075717Z
+LAST-MODIFIED:20261210T075717Z
+SEQUENCE:2
 DTSTART:20271107T030000Z
 DTEND:20271107T050000Z
 SUMMARY:Willoughby Symphony Orchestra – Carmina Burana
 LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
-DESCRIPTION:Various artists\nVenue: The Concourse Concert Hall\nConfirm det
- ails and book: https://www.theconcourse.com.au/event/willoughby-symphony-o
- rchestra-carmina-burana/\nListing source: The Concourse. Times and availab
- ility change - always confirm with the venue.
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-carmina-burana/\nListing source: The Concourse. Tim
+ es and availability change - always confirm with the venue.
 URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-car
  mina-burana/
 CATEGORIES:concert
