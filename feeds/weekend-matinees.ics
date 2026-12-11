@@ -486,6 +486,26 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:e3d09065@matinee-finder
+DTSTAMP:20261211T092924Z
+LAST-MODIFIED:20261211T092924Z
+SEQUENCE:0
+DTSTART:20270213T043000Z
+DTEND:20270213T063000Z
+SUMMARY:Radiant Stars: Afternoon Masterclass & Youth Showcase
+LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
+ 0
+DESCRIPTION:Sydney Opera House\nVenue: Utzon Room\, Sydney Opera House\nCon
+ firm details and book: https://www.sydneyoperahouse.com/classical-music/ra
+ diant-stars-afternoon-masterclass-youth-showcase\nListing source: Sydney O
+ pera House. Times and availability change - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/classical-music/radiant-stars-afternoo
+ n-masterclass-youth-showcase
+CATEGORIES:masterclass
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:67c0c4bc@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
