@@ -28,24 +28,6 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:abb5533c@matinee-finder
-DTSTAMP:20261101T063455Z
-LAST-MODIFIED:20261101T063455Z
-SEQUENCE:0
-DTSTART:20261212T030000Z
-DTEND:20261212T050000Z
-SUMMARY:Noël! Noël! 2026 - Australian Brandenburg Orchestra
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Australian Brandenburg Orchestra\nVenue: City Recital Hall\nCon
- firm details and book: https://www.cityrecitalhall.com/whats-on/events/noe
- l-noel-2026/\nListing source: City Recital Hall. Times and availability ch
- ange - always confirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/noel-noel-2026/
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:3c7f067c@matinee-finder
 DTSTAMP:20261110T034551Z
 LAST-MODIFIED:20261110T034551Z

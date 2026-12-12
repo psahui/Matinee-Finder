@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T20:29:24",
- "generated_date": "2026-12-11",
+ "generated_at": "2026-12-12T20:57:04",
+ "generated_date": "2026-12-12",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 565,
-  "public": 541,
-  "matinee": 182,
-  "public_matinee": 158,
+  "total": 561,
+  "public": 537,
+  "matinee": 181,
+  "public_matinee": 157,
   "tba": 2,
   "needs_review": 1,
   "stale": 0
@@ -371,7 +371,7 @@
    "status": "ok",
    "count": 214,
    "previous_count": 214,
-   "last_success": "2026-12-11T20:26:00",
+   "last_success": "2026-12-12T20:55:34",
    "message": ""
   },
   {
@@ -379,7 +379,7 @@
    "status": "ok",
    "count": 190,
    "previous_count": 190,
-   "last_success": "2026-12-11T20:27:10",
+   "last_success": "2026-12-12T20:56:27",
    "message": ""
   },
   {
@@ -387,7 +387,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-11T20:27:42",
+   "last_success": "2026-12-12T20:56:31",
    "message": ""
   },
   {
@@ -395,7 +395,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-11T20:28:03",
+   "last_success": "2026-12-12T20:56:35",
    "message": ""
   },
   {
@@ -403,23 +403,23 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-11T20:28:58",
+   "last_success": "2026-12-12T20:56:37",
    "message": ""
   },
   {
    "name": "City Recital Hall",
    "status": "ok",
-   "count": 84,
+   "count": 80,
    "previous_count": 84,
-   "last_success": "2026-12-11T20:29:03",
+   "last_success": "2026-12-12T20:56:42",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 63,
+   "count": 62,
    "previous_count": 63,
-   "last_success": "2026-12-11T20:29:13",
+   "last_success": "2026-12-12T20:56:53",
    "message": ""
   },
   {
@@ -427,105 +427,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-11T20:29:23",
+   "last_success": "2026-12-12T20:57:03",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "30c5712b",
-   "title": "Firebird",
-   "raw_title": "Firebird",
-   "performer": "Marko Sever",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [
-    "Stravinsky"
-   ],
-   "works": [],
-   "venue_name": "Sydney Conservatorium of Music",
-   "venue_group": "Verbrugghen Hall",
-   "venue_address": "Sydney Conservatorium of Music, Conservatorium Road, Sydney NSW, Australia",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 10,
-    "on_line": true
-   },
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/firebird",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-11",
-   "time": "19:00",
-   "start_utc": "20261211T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612111900,
-   "date_string": "Friday, 11 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 4,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-19T11:45:20",
-   "first_seen": "2026-11-19T11:45:20",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "4f9de233",
-   "title": "Handel’s Messiah",
-   "raw_title": "Handel’s Messiah",
-   "performer": "Sydney Philharmonia Choirs",
-   "performer_group": "Sydney Philharmonia Choirs",
-   "programme": null,
-   "composers": [
-    "Handel"
-   ],
-   "works": [],
-   "venue_name": "Concert Hall, Sydney Opera House",
-   "venue_group": "Sydney Opera House",
-   "venue_address": "Bennelong Point, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 18,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah",
-   "source": "Sydney Opera House",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "start_utc": "20261211T090000Z",
-   "time_confirmed": true,
-   "sort_key": 202612112000,
-   "date_string": "Friday, 11 December 2026",
-   "time_string": "8:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 4,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 1,
-   "feed_format": 2
-  },
   {
    "id": "aada6ecd",
    "title": "Handel’s Messiah",
@@ -574,51 +480,6 @@
    "feed_format": 2
   },
   {
-   "id": "abb5533c",
-   "title": "Noël! Noël! 2026",
-   "raw_title": "Noël! Noël! 2026",
-   "performer": "Australian Brandenburg Orchestra",
-   "performer_group": "Australian Brandenburg Orchestra",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "City Recital Hall",
-   "venue_group": "City Recital Hall",
-   "venue_address": "2 Angel Pl, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 5,
-    "on_line": true
-   },
-   "url": "https://www.cityrecitalhall.com/whats-on/events/noel-noel-2026/",
-   "source": "City Recital Hall",
-   "date": "2026-12-12",
-   "time": "14:00",
-   "start_utc": "20261212T030000Z",
-   "time_confirmed": true,
-   "sort_key": 202612121400,
-   "date_string": "Saturday, 12 December 2026",
-   "time_string": "2:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 5,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_early",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T17:34:55",
-   "first_seen": "2026-11-01T17:34:55",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
    "id": "3c7f067c",
    "title": "Handel’s Messiah at Sydney Town Hall",
    "raw_title": "Handel’s Messiah at Sydney Town Hall",
@@ -662,51 +523,6 @@
    "stale": false,
    "last_changed": "2026-11-10T14:45:51",
    "first_seen": "2026-11-10T14:45:51",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "c018c313",
-   "title": "Noël! Noël! 2026",
-   "raw_title": "Noël! Noël! 2026",
-   "performer": "Australian Brandenburg Orchestra",
-   "performer_group": "Australian Brandenburg Orchestra",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "City Recital Hall",
-   "venue_group": "City Recital Hall",
-   "venue_address": "2 Angel Pl, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 5,
-    "on_line": true
-   },
-   "url": "https://www.cityrecitalhall.com/whats-on/events/noel-noel-2026/",
-   "source": "City Recital Hall",
-   "date": "2026-12-12",
-   "time": "17:00",
-   "start_utc": "20261212T060000Z",
-   "time_confirmed": true,
-   "sort_key": 202612121700,
-   "date_string": "Saturday, 12 December 2026",
-   "time_string": "5:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 5,
-   "is_weekend": true,
-   "is_matinee": false,
-   "daypart": "twilight",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T17:34:55",
-   "first_seen": "2026-11-01T17:34:55",
    "sequence": 0,
    "feed_format": 2
   },
