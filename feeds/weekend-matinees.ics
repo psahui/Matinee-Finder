@@ -8,44 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:aada6ecd@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20261212T020000Z
-DTEND:20261212T040000Z
-SUMMARY:Handel’s Messiah - Sydney Philharmonia Choirs
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Philharmonia Choirs\nVenue: Concert Hall\, Sydney Opera 
- House\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-p
- hilharmonia-choirs/2026-season/handels-messiah\nListing source: Sydney Ope
- ra House. Times and availability change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season
- /handels-messiah
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:3c7f067c@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261212T040000Z
-DTEND:20261212T060000Z
-SUMMARY:Handel’s Messiah at Sydney Town Hall
-LOCATION:Sydney Town Hall\, George Street\, Sydney NSW 2000
-DESCRIPTION:Radio Community Chest Incorporated\nVenue: Sydney Town Hall\nCo
- nfirm details and book: https://whatson.cityofsydney.nsw.gov.au/events/han
- dels-messiah\nListing source: City of Sydney What's On. Times and availabi
- lity change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/handels-messiah
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:7595f144@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
