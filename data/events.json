@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T18:45:23",
- "generated_date": "2026-12-13",
+ "generated_at": "2026-12-14T19:22:43",
+ "generated_date": "2026-12-14",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 559,
-  "public": 535,
-  "matinee": 179,
-  "public_matinee": 155,
+  "public": 534,
+  "matinee": 177,
+  "public_matinee": 152,
   "tba": 2,
   "needs_review": 1,
   "stale": 0
@@ -369,17 +369,17 @@
   {
    "name": "Sydney Symphony Orchestra",
    "status": "ok",
-   "count": 214,
+   "count": 216,
    "previous_count": 214,
-   "last_success": "2026-12-13T18:44:30",
+   "last_success": "2026-12-14T19:21:11",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
-   "count": 190,
+   "count": 186,
    "previous_count": 190,
-   "last_success": "2026-12-13T18:45:14",
+   "last_success": "2026-12-14T19:21:56",
    "message": ""
   },
   {
@@ -387,7 +387,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-13T18:45:14",
+   "last_success": "2026-12-14T19:22:02",
    "message": ""
   },
   {
@@ -395,7 +395,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-13T18:45:22",
+   "last_success": "2026-12-14T19:22:07",
    "message": ""
   },
   {
@@ -403,7 +403,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-13T18:45:22",
+   "last_success": "2026-12-14T19:22:18",
    "message": ""
   },
   {
@@ -411,15 +411,15 @@
    "status": "ok",
    "count": 80,
    "previous_count": 80,
-   "last_success": "2026-12-13T18:45:22",
+   "last_success": "2026-12-14T19:22:22",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 62,
+   "count": 63,
    "previous_count": 62,
-   "last_success": "2026-12-13T18:45:22",
+   "last_success": "2026-12-14T19:22:33",
    "message": ""
   },
   {
@@ -427,194 +427,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-13T18:45:22",
+   "last_success": "2026-12-14T19:22:43",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "7595f144",
-   "title": "Handel’s Messiah",
-   "raw_title": "Handel’s Messiah",
-   "performer": "Sydney Philharmonia Choirs",
-   "performer_group": "Sydney Philharmonia Choirs",
-   "programme": null,
-   "composers": [
-    "Handel"
-   ],
-   "works": [],
-   "venue_name": "Concert Hall, Sydney Opera House",
-   "venue_group": "Sydney Opera House",
-   "venue_address": "Bennelong Point, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 18,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/handels-messiah",
-   "source": "Sydney Opera House",
-   "date": "2026-12-13",
-   "time": "13:00",
-   "start_utc": "20261213T020000Z",
-   "time_confirmed": true,
-   "sort_key": 202612131300,
-   "date_string": "Sunday, 13 December 2026",
-   "time_string": "1:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 6,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_early",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 1,
-   "feed_format": 2
-  },
-  {
-   "id": "f4ce1183",
-   "title": "Willoughby Symphony Orchestra: Spirit Of Christmas 2026",
-   "raw_title": "Willoughby Symphony Orchestra: Spirit Of Christmas 2026",
-   "performer": "Willoughby Symphony Orchestra",
-   "performer_group": "Willoughby Symphony Orchestra",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "The Concourse Concert Hall",
-   "venue_group": "The Concourse, Chatswood",
-   "venue_address": "409 Victoria Ave, Chatswood NSW 2067",
-   "region": "sydney",
-   "metro": {
-    "station": "Chatswood",
-    "minutes": 7,
-    "on_line": true
-   },
-   "url": "https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-spirit-of-christmas-2026/",
-   "source": "The Concourse",
-   "date": "2026-12-13",
-   "time": "14:00",
-   "start_utc": "20261213T030000Z",
-   "time_confirmed": true,
-   "sort_key": 202612131400,
-   "date_string": "Sunday, 13 December 2026",
-   "time_string": "2:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 6,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_early",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-12-03T02:20:17",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 3,
-   "feed_format": 2
-  },
-  {
-   "id": "9cb8a534",
-   "title": "Handel’s Messiah at Sydney Town Hall",
-   "raw_title": "Handel’s Messiah at Sydney Town Hall",
-   "performer": "Radio Community Chest Incorporated",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [
-    "Handel"
-   ],
-   "works": [],
-   "venue_name": "Sydney Town Hall",
-   "venue_group": "Sydney Town Hall",
-   "venue_address": "George Street, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Gadigal",
-    "minutes": 4,
-    "on_line": true
-   },
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/handels-messiah",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-13",
-   "time": "15:00",
-   "start_utc": "20261213T040000Z",
-   "time_confirmed": true,
-   "sort_key": 202612131500,
-   "date_string": "Sunday, 13 December 2026",
-   "time_string": "3:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 6,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_late",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-10T14:45:51",
-   "first_seen": "2026-11-10T14:45:51",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "398c3520",
-   "title": "Alexander conducts Mozart and Beethoven",
-   "raw_title": "Alexander conducts Mozart and Beethoven",
-   "performer": "Alexander Yau",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [
-    "Mozart",
-    "Beethoven"
-   ],
-   "works": [],
-   "venue_name": "Pitt Street Uniting Church",
-   "venue_group": "Other venues",
-   "venue_address": "Pitt Street Uniting Church, Pitt Street, Sydney NSW, Australia",
-   "region": "sydney",
-   "metro": null,
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/alexander-conducts-mozart-and-beethoven",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-13",
-   "time": "16:00",
-   "start_utc": "20261213T050000Z",
-   "time_confirmed": true,
-   "sort_key": 202612131600,
-   "date_string": "Sunday, 13 December 2026",
-   "time_string": "4:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 6,
-   "is_weekend": true,
-   "is_matinee": true,
-   "daypart": "afternoon_late",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-12-04T07:00:35",
-   "first_seen": "2026-12-04T07:00:35",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "2f5ddd23",
    "title": "On Second Thought",
@@ -674,6 +491,47 @@
    "stale": false,
    "last_changed": "2026-11-01T17:34:55",
    "first_seen": "2026-11-01T17:34:55",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "f18c369e",
+   "title": "Together In Harmony",
+   "raw_title": "Together In Harmony",
+   "performer": "Mosaic Voices",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Christ Church St Laurence",
+   "venue_group": "Other venues",
+   "venue_address": "Christ Church St Laurence, George Street, Haymarket NSW, Australia",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/together-in-harmony",
+   "source": "City of Sydney What's On",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "start_utc": "20261215T080000Z",
+   "time_confirmed": true,
+   "sort_key": 202612151900,
+   "date_string": "Tuesday, 15 December 2026",
+   "time_string": "7:00 PM",
+   "month_key": "2026-12",
+   "month_label": "December 2026",
+   "weekday": 1,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-14T19:22:43",
+   "first_seen": "2026-12-14T19:22:43",
    "sequence": 0,
    "feed_format": 2
   },
@@ -13054,6 +12912,59 @@
    "feed_format": 2
   },
   {
+   "id": "fe40405f",
+   "title": "Beethoven & The Flying Orchestra in Dubbo",
+   "raw_title": "For Schools: Beethoven & The Flying Orchestra in Dubbo",
+   "performer": "Sydney Symphony Orchestra",
+   "performer_group": "Sydney Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Beethoven",
+    "Joseph Twist"
+   ],
+   "works": [
+    {
+     "composer": "Beethoven",
+     "work": "Symphony No.5 (excerpts)"
+    },
+    {
+     "composer": "Joseph Twist",
+     "work": "The Flying Orchestra"
+    }
+   ],
+   "venue_name": "Dubbo Regional Theatre & Convention Centre",
+   "venue_group": "Other venues",
+   "venue_address": "Sydney, NSW",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://www.sydneysymphony.com/events/for-schools-beethoven-and-the-flying-orchestra-in-dubbo",
+   "source": "Sydney Symphony Orchestra",
+   "date": "2027-04-30",
+   "time": "10:30",
+   "start_utc": "20270430T003000Z",
+   "time_confirmed": true,
+   "sort_key": 202704301030,
+   "date_string": "Friday, 30 April 2027",
+   "time_string": "10:30 AM",
+   "month_key": "2027-04",
+   "month_label": "April 2027",
+   "weekday": 4,
+   "is_weekend": false,
+   "is_matinee": true,
+   "daypart": "morning",
+   "access": "schools",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "keyword",
+   "stale": false,
+   "last_changed": "2026-12-14T19:22:43",
+   "first_seen": "2026-12-14T19:22:43",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "c5807eec",
    "title": "Ready, Set, Listen! Peter and the Wolf",
    "raw_title": "For Schools: Ready, Set, Listen! Peter and the Wolf",
@@ -13155,6 +13066,59 @@
    "last_changed": "2026-10-10T16:43:13",
    "first_seen": "2026-08-20T05:07:46",
    "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "08db57f8",
+   "title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Dubbo",
+   "raw_title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Dubbo",
+   "performer": "Sydney Symphony Orchestra",
+   "performer_group": "Sydney Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Reinecke",
+    "Beethoven"
+   ],
+   "works": [
+    {
+     "composer": "Reinecke",
+     "work": "Flute Concerto"
+    },
+    {
+     "composer": "Beethoven",
+     "work": "Symphony No.5"
+    }
+   ],
+   "venue_name": "Dubbo Regional Theatre & Convention Centre",
+   "venue_group": "Other venues",
+   "venue_address": "Sydney, NSW",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beethovens-fifth-symphony-in-dubbo",
+   "source": "Sydney Symphony Orchestra",
+   "date": "2027-04-30",
+   "time": "19:30",
+   "start_utc": "20270430T093000Z",
+   "time_confirmed": true,
+   "sort_key": 202704301930,
+   "date_string": "Friday, 30 April 2027",
+   "time_string": "7:30 PM",
+   "month_key": "2027-04",
+   "month_label": "April 2027",
+   "weekday": 4,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-14T19:22:43",
+   "first_seen": "2026-12-14T19:22:43",
+   "sequence": 0,
    "feed_format": 2
   },
   {
@@ -29288,6 +29252,51 @@
    "last_changed": "2026-10-10T16:43:13",
    "first_seen": "2026-08-20T05:07:46",
    "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "ed5457a8",
+   "title": "Willoughby Symphony Orchestra – Spirit Of Christmas 2027",
+   "raw_title": "Willoughby Symphony Orchestra – Spirit Of Christmas 2027",
+   "performer": "Willoughby Symphony Orchestra",
+   "performer_group": "Willoughby Symphony Orchestra",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "The Concourse Concert Hall",
+   "venue_group": "The Concourse, Chatswood",
+   "venue_address": "409 Victoria Ave, Chatswood NSW 2067",
+   "region": "sydney",
+   "metro": {
+    "station": "Chatswood",
+    "minutes": 7,
+    "on_line": true
+   },
+   "url": "https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-spirit-of-christmas-2027/",
+   "source": "The Concourse",
+   "date": "2027-12-12",
+   "time": "14:00",
+   "start_utc": "20271212T030000Z",
+   "time_confirmed": true,
+   "sort_key": 202712121400,
+   "date_string": "Sunday, 12 December 2027",
+   "time_string": "2:00 PM",
+   "month_key": "2027-12",
+   "month_label": "December 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_early",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-14T19:22:43",
+   "first_seen": "2026-12-14T19:22:43",
+   "sequence": 0,
    "feed_format": 2
   },
   {
