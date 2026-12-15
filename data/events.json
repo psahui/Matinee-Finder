@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T19:22:43",
- "generated_date": "2026-12-14",
+ "generated_at": "2026-12-16T01:29:46",
+ "generated_date": "2026-12-16",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 559,
-  "public": 534,
+  "total": 557,
+  "public": 532,
   "matinee": 177,
   "public_matinee": 152,
   "tba": 2,
@@ -313,7 +313,6 @@
    "Telemann",
    "Anna Thorvaldsdottir",
    "Michael Tippett",
-   "Joaquín Turina",
    "Alex Turley",
    "Joseph Twist",
    "Pēteris Vasks",
@@ -369,17 +368,17 @@
   {
    "name": "Sydney Symphony Orchestra",
    "status": "ok",
-   "count": 216,
-   "previous_count": 214,
-   "last_success": "2026-12-14T19:21:11",
+   "count": 217,
+   "previous_count": 216,
+   "last_success": "2026-12-16T01:26:37",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
    "count": 186,
-   "previous_count": 190,
-   "last_success": "2026-12-14T19:21:56",
+   "previous_count": 186,
+   "last_success": "2026-12-16T01:28:17",
    "message": ""
   },
   {
@@ -387,7 +386,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-14T19:22:02",
+   "last_success": "2026-12-16T01:28:20",
    "message": ""
   },
   {
@@ -395,7 +394,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-14T19:22:07",
+   "last_success": "2026-12-16T01:28:24",
    "message": ""
   },
   {
@@ -403,23 +402,23 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-14T19:22:18",
+   "last_success": "2026-12-16T01:29:20",
    "message": ""
   },
   {
    "name": "City Recital Hall",
    "status": "ok",
-   "count": 80,
+   "count": 79,
    "previous_count": 80,
-   "last_success": "2026-12-14T19:22:22",
+   "last_success": "2026-12-16T01:29:24",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
    "count": 63,
-   "previous_count": 62,
-   "last_success": "2026-12-14T19:22:33",
+   "previous_count": 63,
+   "last_success": "2026-12-16T01:29:35",
    "message": ""
   },
   {
@@ -427,159 +426,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-14T19:22:43",
+   "last_success": "2026-12-16T01:29:45",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "2f5ddd23",
-   "title": "On Second Thought",
-   "raw_title": "On Second Thought",
-   "performer": "Selby & Friends",
-   "performer_group": "Selby & Friends",
-   "programme": null,
-   "composers": [
-    "Mozart",
-    "Joaquín Turina",
-    "Dvořák"
-   ],
-   "works": [
-    {
-     "composer": "Mozart",
-     "work": "Piano Trio No. 2 in G major, K. 496 (1786)"
-    },
-    {
-     "composer": "Joaquín Turina",
-     "work": "Piano Trio No. 2 in B minor, Op. 76 (1933)"
-    },
-    {
-     "composer": "Dvořák",
-     "work": "Piano Trio No. 2 in G minor Op. 26, B. 56 (1876)"
-    }
-   ],
-   "venue_name": "City Recital Hall",
-   "venue_group": "City Recital Hall",
-   "venue_address": "2 Angel Pl, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 5,
-    "on_line": true
-   },
-   "url": "https://www.cityrecitalhall.com/whats-on/events/on-second-thought/",
-   "source": "City Recital Hall",
-   "date": "2026-12-14",
-   "time": "19:00",
-   "start_utc": "20261214T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612141900,
-   "date_string": "Monday, 14 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 0,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T17:34:55",
-   "first_seen": "2026-11-01T17:34:55",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "f18c369e",
-   "title": "Together In Harmony",
-   "raw_title": "Together In Harmony",
-   "performer": "Mosaic Voices",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "Christ Church St Laurence",
-   "venue_group": "Other venues",
-   "venue_address": "Christ Church St Laurence, George Street, Haymarket NSW, Australia",
-   "region": "sydney",
-   "metro": null,
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/together-in-harmony",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "start_utc": "20261215T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612151900,
-   "date_string": "Tuesday, 15 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 1,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-12-14T19:22:43",
-   "first_seen": "2026-12-14T19:22:43",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "b8574ae0",
-   "title": "Sydney Town Hall organ recitals",
-   "raw_title": "Sydney Town Hall organ recitals",
-   "performer": "City of Sydney",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "Sydney Town Hall",
-   "venue_group": "Sydney Town Hall",
-   "venue_address": "483 George Street",
-   "region": "sydney",
-   "metro": {
-    "station": "Gadigal",
-    "minutes": 4,
-    "on_line": true
-   },
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-recitals",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-15",
-   "time": "20:00",
-   "start_utc": "20261215T090000Z",
-   "time_confirmed": true,
-   "sort_key": 202612152000,
-   "date_string": "Tuesday, 15 December 2026",
-   "time_string": "8:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 1,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-10T14:45:51",
-   "first_seen": "2026-11-10T14:45:51",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "81af48ad",
    "title": "Lessons & Carols",
@@ -12803,6 +12654,59 @@
    "stale": false,
    "last_changed": "2026-11-01T17:34:55",
    "first_seen": "2026-11-01T17:34:55",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "d428adc2",
+   "title": "The Sydney Symphony performs Beethoven’s Fifth Symphony in Bathurst",
+   "raw_title": "The Sydney Symphony performs Beethoven’s Fifth Symphony in Bathurst",
+   "performer": "Sydney Symphony Orchestra",
+   "performer_group": "Sydney Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Reinecke",
+    "Beethoven"
+   ],
+   "works": [
+    {
+     "composer": "Reinecke",
+     "work": "Flute Concerto"
+    },
+    {
+     "composer": "Beethoven",
+     "work": "Symphony No.5"
+    }
+   ],
+   "venue_name": "Bathurst Memorial Entertainment Centre",
+   "venue_group": "Other venues",
+   "venue_address": "Sydney, NSW",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beethovens-fifth-symphony-in-bathurst",
+   "source": "Sydney Symphony Orchestra",
+   "date": "2027-04-28",
+   "time": "19:30",
+   "start_utc": "20270428T093000Z",
+   "time_confirmed": true,
+   "sort_key": 202704281930,
+   "date_string": "Wednesday, 28 April 2027",
+   "time_string": "7:30 PM",
+   "month_key": "2027-04",
+   "month_label": "April 2027",
+   "weekday": 2,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-16T01:29:46",
+   "first_seen": "2026-12-16T01:29:46",
    "sequence": 0,
    "feed_format": 2
   },

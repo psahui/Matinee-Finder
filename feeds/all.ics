@@ -8,62 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:2f5ddd23@matinee-finder
-DTSTAMP:20261101T063455Z
-LAST-MODIFIED:20261101T063455Z
-SEQUENCE:0
-DTSTART:20261214T080000Z
-DTEND:20261214T100000Z
-SUMMARY:On Second Thought - Selby & Friends
-LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
-DESCRIPTION:Selby & Friends\nVenue: City Recital Hall\nConfirm details and 
- book: https://www.cityrecitalhall.com/whats-on/events/on-second-thought/\n
- Listing source: City Recital Hall. Times and availability change - always 
- confirm with the venue.
-URL:https://www.cityrecitalhall.com/whats-on/events/on-second-thought/
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:f18c369e@matinee-finder
-DTSTAMP:20261214T082243Z
-LAST-MODIFIED:20261214T082243Z
-SEQUENCE:0
-DTSTART:20261215T080000Z
-DTEND:20261215T100000Z
-SUMMARY:Together In Harmony
-LOCATION:Christ Church St Laurence\, Christ Church St Laurence\, George Str
- eet\, Haymarket NSW\, Australia
-DESCRIPTION:Mosaic Voices\nVenue: Christ Church St Laurence\nConfirm detail
- s and book: https://whatson.cityofsydney.nsw.gov.au/events/together-in-har
- mony\nListing source: City of Sydney What's On. Times and availability cha
- nge - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/together-in-harmony
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:b8574ae0@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261215T090000Z
-DTEND:20261215T110000Z
-SUMMARY:Sydney Town Hall organ recitals
-LOCATION:Sydney Town Hall\, 483 George Street
-DESCRIPTION:City of Sydney\nVenue: Sydney Town Hall\nConfirm details and bo
- ok: https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-
- recitals\nListing source: City of Sydney What's On. Times and availability
-  change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-r
- ecitals
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:81af48ad@matinee-finder
 DTSTAMP:20261027T223825Z
 LAST-MODIFIED:20261027T223825Z
@@ -4836,6 +4780,27 @@ DESCRIPTION:Australian Brandenburg Orchestra\nVenue: City Recital Hall\nCon
  don-my-french/\nListing source: City Recital Hall. Times and availability 
  change - always confirm with the venue.
 URL:https://www.cityrecitalhall.com/whats-on/events/pardon-my-french/
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:d428adc2@matinee-finder
+DTSTAMP:20261215T142946Z
+LAST-MODIFIED:20261215T142946Z
+SEQUENCE:0
+DTSTART:20270428T093000Z
+DTEND:20270428T113000Z
+SUMMARY:The Sydney Symphony performs Beethoven’s Fifth Symphony in Bathur
+ st - Sydney Symphony Orchestra
+LOCATION:Bathurst Memorial Entertainment Centre\, Sydney\, NSW
+DESCRIPTION:Sydney Symphony Orchestra\nVenue: Bathurst Memorial Entertainme
+ nt Centre\nConfirm details and book: https://www.sydneysymphony.com/events
+ /the-sydney-symphony-performs-beethovens-fifth-symphony-in-bathurst\nListi
+ ng source: Sydney Symphony Orchestra. Times and availability change - alwa
+ ys confirm with the venue.
+URL:https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beet
+ hovens-fifth-symphony-in-bathurst
 CATEGORIES:concert
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
