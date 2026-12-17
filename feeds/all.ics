@@ -2568,6 +2568,24 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:a666be1c@matinee-finder
+DTSTAMP:20261217T003828Z
+LAST-MODIFIED:20261217T003828Z
+SEQUENCE:0
+DTSTART:20270226T080000Z
+DTEND:20270226T100000Z
+SUMMARY:Kabarnos - Hymns of Love
+LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
+DESCRIPTION:ML Events\nVenue: City Recital Hall\nConfirm details and book: 
+ https://www.cityrecitalhall.com/whats-on/events/kabarnos-hymns-of-love/\nL
+ isting source: City Recital Hall. Times and availability change - always c
+ onfirm with the venue.
+URL:https://www.cityrecitalhall.com/whats-on/events/kabarnos-hymns-of-love/
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:9d1a5581@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -6583,6 +6601,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:39bc95d3@matinee-finder
+DTSTAMP:20261217T003828Z
+LAST-MODIFIED:20261217T003828Z
+SEQUENCE:0
+DTSTART:20270717T070000Z
+DTEND:20270717T090000Z
+SUMMARY:Simon Halsey conducts Brahms Requiem
+LOCATION:City Recital Hall\, 2 Angel Pl\, Sydney NSW 2000
+DESCRIPTION:Sydney Chamber Choir\nVenue: City Recital Hall\nConfirm details
+  and book: https://www.cityrecitalhall.com/whats-on/events/simon-halsey-co
+ nducts-brahms-requiem/\nListing source: City Recital Hall. Times and avail
+ ability change - always confirm with the venue.
+URL:https://www.cityrecitalhall.com/whats-on/events/simon-halsey-conducts-b
+ rahms-requiem/
+CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5c9cf958@matinee-finder
 DTSTAMP:20261208T061918Z
 LAST-MODIFIED:20261208T061918Z
@@ -7866,11 +7903,11 @@ STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
 UID:5499e249@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20270821T100000Z
-DTEND:20270821T120000Z
+DTSTAMP:20261217T003828Z
+LAST-MODIFIED:20261217T003828Z
+SEQUENCE:2
+DTSTART:20270821T090000Z
+DTEND:20270821T110000Z
 SUMMARY:Sydney Symphony for a Day - Sydney Symphony Orchestra
 LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
  000

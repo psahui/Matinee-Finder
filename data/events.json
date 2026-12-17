@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T19:49:57",
- "generated_date": "2026-12-16",
+ "generated_at": "2026-12-17T11:38:28",
+ "generated_date": "2026-12-17",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 557,
-  "public": 532,
+  "total": 559,
+  "public": 534,
   "matinee": 177,
   "public_matinee": 152,
   "tba": 2,
@@ -200,6 +200,7 @@
    "Britten",
    "Brixi",
    "Bruckner",
+   "William Byrd",
    "Le Camus",
    "André Caplet",
    "Cattaneo",
@@ -215,6 +216,7 @@
    "Dvořák",
    "Ross Edwards",
    "Elgar",
+   "Ēriks Ešenvalds",
    "Fauré",
    "Françaix",
    "Gershwin",
@@ -302,6 +304,7 @@
    "Shostakovich",
    "Sibelius",
    "Smyth",
+   "Paul Stanhope",
    "Stockhausen",
    "Richard Strauss",
    "Strauss",
@@ -370,7 +373,7 @@
    "status": "ok",
    "count": 217,
    "previous_count": 217,
-   "last_success": "2026-12-16T19:49:49",
+   "last_success": "2026-12-17T11:37:08",
    "message": ""
   },
   {
@@ -378,7 +381,7 @@
    "status": "ok",
    "count": 186,
    "previous_count": 186,
-   "last_success": "2026-12-16T19:49:49",
+   "last_success": "2026-12-17T11:37:50",
    "message": ""
   },
   {
@@ -386,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-16T19:49:53",
+   "last_success": "2026-12-17T11:37:55",
    "message": ""
   },
   {
@@ -394,7 +397,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-16T19:49:57",
+   "last_success": "2026-12-17T11:37:59",
    "message": ""
   },
   {
@@ -402,23 +405,23 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-16T19:49:57",
+   "last_success": "2026-12-17T11:38:02",
    "message": ""
   },
   {
    "name": "City Recital Hall",
    "status": "ok",
-   "count": 79,
+   "count": 81,
    "previous_count": 79,
-   "last_success": "2026-12-16T19:49:57",
+   "last_success": "2026-12-17T11:38:07",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 63,
+   "count": 61,
    "previous_count": 63,
-   "last_success": "2026-12-16T19:49:57",
+   "last_success": "2026-12-17T11:38:17",
    "message": ""
   },
   {
@@ -426,7 +429,7 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-16T19:49:57",
+   "last_success": "2026-12-17T11:38:27",
    "message": ""
   }
  ],
@@ -6818,6 +6821,51 @@
    "stale": false,
    "last_changed": "2026-11-01T18:03:21",
    "first_seen": "2026-11-01T18:03:21",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "a666be1c",
+   "title": "Kabarnos - Hymns of Love",
+   "raw_title": "Kabarnos - Hymns of Love",
+   "performer": "ML Events",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "City Recital Hall",
+   "venue_group": "City Recital Hall",
+   "venue_address": "2 Angel Pl, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 5,
+    "on_line": true
+   },
+   "url": "https://www.cityrecitalhall.com/whats-on/events/kabarnos-hymns-of-love/",
+   "source": "City Recital Hall",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "start_utc": "20270226T080000Z",
+   "time_confirmed": true,
+   "sort_key": 202702261900,
+   "date_string": "Friday, 26 February 2027",
+   "time_string": "7:00 PM",
+   "month_key": "2027-02",
+   "month_label": "February 2027",
+   "weekday": 4,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-17T11:38:28",
+   "first_seen": "2026-12-17T11:38:28",
    "sequence": 0,
    "feed_format": 2
   },
@@ -18176,6 +18224,78 @@
    "feed_format": 2
   },
   {
+   "id": "39bc95d3",
+   "title": "Simon Halsey conducts Brahms Requiem",
+   "raw_title": "Simon Halsey conducts Brahms Requiem",
+   "performer": "Sydney Chamber Choir",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [
+    "Brahms",
+    "William Byrd",
+    "Ēriks Ešenvalds",
+    "Caroline Shaw",
+    "Paul Stanhope"
+   ],
+   "works": [
+    {
+     "composer": "Brahms",
+     "work": "A German Requiem"
+    },
+    {
+     "composer": "William Byrd",
+     "work": "Sing joyfully"
+    },
+    {
+     "composer": "Ēriks Ešenvalds",
+     "work": "The Light We Share"
+    },
+    {
+     "composer": "Caroline Shaw",
+     "work": "and the swallow"
+    },
+    {
+     "composer": "Paul Stanhope",
+     "work": "Agnus Dei / Do Not Stand at my Grave and Weep"
+    }
+   ],
+   "venue_name": "City Recital Hall",
+   "venue_group": "City Recital Hall",
+   "venue_address": "2 Angel Pl, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 5,
+    "on_line": true
+   },
+   "url": "https://www.cityrecitalhall.com/whats-on/events/simon-halsey-conducts-brahms-requiem/",
+   "source": "City Recital Hall",
+   "date": "2027-07-17",
+   "time": "17:00",
+   "start_utc": "20270717T070000Z",
+   "time_confirmed": true,
+   "sort_key": 202707171700,
+   "date_string": "Saturday, 17 July 2027",
+   "time_string": "5:00 PM",
+   "month_key": "2027-07",
+   "month_label": "July 2027",
+   "weekday": 5,
+   "is_weekend": true,
+   "is_matinee": false,
+   "daypart": "twilight",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-17T11:38:28",
+   "first_seen": "2026-12-17T11:38:28",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "5c9cf958",
    "title": "The Pirates of Penzance",
    "raw_title": "The Pirates of Penzance",
@@ -21797,12 +21917,12 @@
    "url": "https://www.sydneysymphony.com/events/sydney-symphony-for-a-day-2027",
    "source": "Sydney Symphony Orchestra",
    "date": "2027-08-21",
-   "time": "20:00",
-   "start_utc": "20270821T100000Z",
+   "time": "19:00",
+   "start_utc": "20270821T090000Z",
    "time_confirmed": true,
-   "sort_key": 202708212000,
+   "sort_key": 202708211900,
    "date_string": "Saturday, 21 August 2027",
-   "time_string": "8:00 PM",
+   "time_string": "7:00 PM",
    "month_key": "2027-08",
    "month_label": "August 2027",
    "weekday": 5,
@@ -21816,9 +21936,9 @@
    "needs_review": false,
    "classified_by": "default",
    "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
+   "last_changed": "2026-12-17T11:38:28",
    "first_seen": "2026-09-11T07:12:49",
-   "sequence": 1,
+   "sequence": 2,
    "feed_format": 2
   },
   {
