@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T11:38:28",
- "generated_date": "2026-12-17",
+ "generated_at": "2026-12-18T09:30:51",
+ "generated_date": "2026-12-18",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 559,
-  "public": 534,
+  "total": 557,
+  "public": 532,
   "matinee": 177,
   "public_matinee": 152,
   "tba": 2,
@@ -373,7 +373,7 @@
    "status": "ok",
    "count": 217,
    "previous_count": 217,
-   "last_success": "2026-12-17T11:37:08",
+   "last_success": "2026-12-18T09:30:11",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 186,
    "previous_count": 186,
-   "last_success": "2026-12-17T11:37:50",
+   "last_success": "2026-12-18T09:30:40",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-17T11:37:55",
+   "last_success": "2026-12-18T09:30:40",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 17,
    "previous_count": 17,
-   "last_success": "2026-12-17T11:37:59",
+   "last_success": "2026-12-18T09:30:43",
    "message": ""
   },
   {
@@ -405,23 +405,23 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-17T11:38:02",
+   "last_success": "2026-12-18T09:30:51",
    "message": ""
   },
   {
    "name": "City Recital Hall",
    "status": "ok",
    "count": 81,
-   "previous_count": 79,
-   "last_success": "2026-12-17T11:38:07",
+   "previous_count": 81,
+   "last_success": "2026-12-18T09:30:51",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
    "count": 61,
-   "previous_count": 63,
-   "last_success": "2026-12-17T11:38:17",
+   "previous_count": 61,
+   "last_success": "2026-12-18T09:30:51",
    "message": ""
   },
   {
@@ -429,99 +429,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-17T11:38:27",
+   "last_success": "2026-12-18T09:30:51",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "81af48ad",
-   "title": "Lessons & Carols",
-   "raw_title": "Lessons & Carols",
-   "performer": "Sydney Philharmonia Choirs",
-   "performer_group": "Sydney Philharmonia Choirs",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "St Philip’s Church York Street",
-   "venue_group": "Other venues",
-   "venue_address": "Sydney, NSW",
-   "region": "sydney",
-   "metro": {
-    "station": "Barangaroo",
-    "minutes": 10,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols",
-   "source": "Sydney Opera House",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "start_utc": "20261217T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612171900,
-   "date_string": "Thursday, 17 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 3,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-28T09:38:25",
-   "first_seen": "2026-10-28T09:38:25",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "ff5b972e",
-   "title": "Mosman Concert Series presents the Mosman Messiah!",
-   "raw_title": "Mosman Concert Series presents the Mosman Messiah!",
-   "performer": "Mosman Concert Series",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [
-    "Handel"
-   ],
-   "works": [],
-   "venue_name": "Blessed Sacrament Clifton Gardens",
-   "venue_group": "Other venues",
-   "venue_address": "Blessed Sacrament Clifton Gardens, Bradleys Head Road, Mosman NSW, Australia",
-   "region": "sydney",
-   "metro": null,
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/mosman-concert-series-presents-the-mosman-messiah-2",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "start_utc": "20261217T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612171900,
-   "date_string": "Thursday, 17 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 3,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-12T12:01:00",
-   "first_seen": "2026-11-12T12:01:00",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "0e3701cf",
    "title": "Lessons & Carols",

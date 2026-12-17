@@ -8,46 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:81af48ad@matinee-finder
-DTSTAMP:20261027T223825Z
-LAST-MODIFIED:20261027T223825Z
-SEQUENCE:0
-DTSTART:20261217T080000Z
-DTEND:20261217T100000Z
-SUMMARY:Lessons & Carols - Sydney Philharmonia Choirs
-LOCATION:St Philip’s Church York Street\, Sydney\, NSW
-DESCRIPTION:Sydney Philharmonia Choirs\nVenue: St Philip’s Church York St
- reet\nConfirm details and book: https://www.sydneyoperahouse.com/sydney-ph
- ilharmonia-choirs/2026-season/lessons-carols\nListing source: Sydney Opera
-  House. Times and availability change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season
- /lessons-carols
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:ff5b972e@matinee-finder
-DTSTAMP:20261112T010100Z
-LAST-MODIFIED:20261112T010100Z
-SEQUENCE:0
-DTSTART:20261217T080000Z
-DTEND:20261217T100000Z
-SUMMARY:Mosman Concert Series presents the Mosman Messiah!
-LOCATION:Blessed Sacrament Clifton Gardens\, Blessed Sacrament Clifton Gard
- ens\, Bradleys Head Road\, Mosman NSW\, Australia
-DESCRIPTION:Mosman Concert Series\nVenue: Blessed Sacrament Clifton Gardens
- \nConfirm details and book: https://whatson.cityofsydney.nsw.gov.au/events
- /mosman-concert-series-presents-the-mosman-messiah-2\nListing source: City
-  of Sydney What's On. Times and availability change - always confirm with 
- the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/mosman-concert-series-pr
- esents-the-mosman-messiah-2
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:0e3701cf@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
