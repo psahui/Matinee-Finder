@@ -2632,6 +2632,25 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:b3500f6e@matinee-finder
+DTSTAMP:20261218T223001Z
+LAST-MODIFIED:20261218T223001Z
+SEQUENCE:0
+DTSTART:20271106T030000Z
+DTEND:20271106T050000Z
+SUMMARY:Willoughby Symphony Orchestra – Firebird For Families
+LOCATION:The Concourse Concert Hall\, 409 Victoria Ave\, Chatswood NSW 2067
+DESCRIPTION:Willoughby Symphony Orchestra\nVenue: The Concourse Concert Hal
+ l\nConfirm details and book: https://www.theconcourse.com.au/event/willoug
+ hby-symphony-orchestra-firebird-for-families/\nListing source: The Concour
+ se. Times and availability change - always confirm with the venue.
+URL:https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-fir
+ ebird-for-families/
+CATEGORIES:family
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:5e5e5e1d@matinee-finder
 DTSTAMP:20261210T075717Z
 LAST-MODIFIED:20261210T075717Z

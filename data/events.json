@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T09:30:51",
- "generated_date": "2026-12-18",
+ "generated_at": "2026-12-19T09:30:01",
+ "generated_date": "2026-12-19",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 557,
   "public": 532,
-  "matinee": 177,
-  "public_matinee": 152,
-  "tba": 2,
+  "matinee": 178,
+  "public_matinee": 153,
+  "tba": 1,
   "needs_review": 1,
   "stale": 0
  },
@@ -371,9 +371,9 @@
   {
    "name": "Sydney Symphony Orchestra",
    "status": "ok",
-   "count": 217,
+   "count": 218,
    "previous_count": 217,
-   "last_success": "2026-12-18T09:30:11",
+   "last_success": "2026-12-19T09:27:03",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 186,
    "previous_count": 186,
-   "last_success": "2026-12-18T09:30:40",
+   "last_success": "2026-12-19T09:27:54",
    "message": ""
   },
   {
@@ -389,15 +389,15 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-18T09:30:40",
+   "last_success": "2026-12-19T09:28:20",
    "message": ""
   },
   {
    "name": "The Concourse",
    "status": "ok",
-   "count": 17,
+   "count": 18,
    "previous_count": 17,
-   "last_success": "2026-12-18T09:30:43",
+   "last_success": "2026-12-19T09:28:43",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-18T09:30:51",
+   "last_success": "2026-12-19T09:29:39",
    "message": ""
   },
   {
@@ -413,15 +413,15 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-18T09:30:51",
+   "last_success": "2026-12-19T09:29:43",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
-   "count": 61,
+   "count": 59,
    "previous_count": 61,
-   "last_success": "2026-12-18T09:30:51",
+   "last_success": "2026-12-19T09:29:51",
    "message": ""
   },
   {
@@ -429,56 +429,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-18T09:30:51",
+   "last_success": "2026-12-19T09:30:01",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "0e3701cf",
-   "title": "Lessons & Carols",
-   "raw_title": "Lessons & Carols",
-   "performer": "Sydney Philharmonia Choirs",
-   "performer_group": "Sydney Philharmonia Choirs",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "St Philip’s Church York Street",
-   "venue_group": "Other venues",
-   "venue_address": "Sydney, NSW",
-   "region": "sydney",
-   "metro": {
-    "station": "Barangaroo",
-    "minutes": 10,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/sydney-philharmonia-choirs/2026-season/lessons-carols",
-   "source": "Sydney Opera House",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "start_utc": "20261218T080000Z",
-   "time_confirmed": true,
-   "sort_key": 202612181900,
-   "date_string": "Friday, 18 December 2026",
-   "time_string": "7:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 4,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
-   "first_seen": "2026-08-07T11:57:59",
-   "sequence": 1,
-   "feed_format": 2
-  },
   {
    "id": "66f6d44b",
    "title": "Lessons & Carols",
@@ -14993,6 +14948,59 @@
    "feed_format": 2
   },
   {
+   "id": "3d7be93f",
+   "title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Albury",
+   "raw_title": "The Sydney Symphony Performs Beethoven’s Fifth Symphony in Albury",
+   "performer": "Sydney Symphony Orchestra",
+   "performer_group": "Sydney Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Reinecke",
+    "Beethoven"
+   ],
+   "works": [
+    {
+     "composer": "Reinecke",
+     "work": "Flute Concerto"
+    },
+    {
+     "composer": "Beethoven",
+     "work": "Symphony No.5"
+    }
+   ],
+   "venue_name": "Albury Entertainment Centre",
+   "venue_group": "Other venues",
+   "venue_address": "Sydney, NSW",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://www.sydneysymphony.com/events/the-sydney-symphony-performs-beethovens-fifth-symphony-in-albury",
+   "source": "Sydney Symphony Orchestra",
+   "date": "2027-06-04",
+   "time": "19:30",
+   "start_utc": "20270604T093000Z",
+   "time_confirmed": true,
+   "sort_key": 202706041930,
+   "date_string": "Friday, 04 June 2027",
+   "time_string": "7:30 PM",
+   "month_key": "2027-06",
+   "month_label": "June 2027",
+   "weekday": 4,
+   "is_weekend": false,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "concert"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-19T09:30:01",
+   "first_seen": "2026-12-19T09:30:01",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "c2cae521",
    "title": "Borrowed Baroque",
    "raw_title": "Borrowed Baroque",
@@ -26549,6 +26557,53 @@
    "feed_format": 2
   },
   {
+   "id": "b3500f6e",
+   "title": "Willoughby Symphony Orchestra – Firebird For Families",
+   "raw_title": "Willoughby Symphony Orchestra – Firebird For Families",
+   "performer": "Willoughby Symphony Orchestra",
+   "performer_group": "Willoughby Symphony Orchestra",
+   "programme": null,
+   "composers": [
+    "Stravinsky"
+   ],
+   "works": [],
+   "venue_name": "The Concourse Concert Hall",
+   "venue_group": "The Concourse, Chatswood",
+   "venue_address": "409 Victoria Ave, Chatswood NSW 2067",
+   "region": "sydney",
+   "metro": {
+    "station": "Chatswood",
+    "minutes": 7,
+    "on_line": true
+   },
+   "url": "https://www.theconcourse.com.au/event/willoughby-symphony-orchestra-firebird-for-families/",
+   "source": "The Concourse",
+   "date": "2027-11-06",
+   "time": "14:00",
+   "start_utc": "20271106T030000Z",
+   "time_confirmed": true,
+   "sort_key": 202711061400,
+   "date_string": "Saturday, 06 November 2027",
+   "time_string": "2:00 PM",
+   "month_key": "2027-11",
+   "month_label": "November 2027",
+   "weekday": 5,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_early",
+   "access": "public",
+   "formats": [
+    "family"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-19T09:30:01",
+   "first_seen": "2026-12-19T09:30:01",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
    "id": "60946179",
    "title": "Sydney International Organ Festival",
    "raw_title": "Sydney International Organ Festival",
@@ -26638,53 +26693,6 @@
    "last_changed": "2026-12-10T18:57:17",
    "first_seen": "2026-08-10T05:21:29",
    "sequence": 2,
-   "feed_format": 2
-  },
-  {
-   "id": "590ee475",
-   "title": "Firebird for Families",
-   "raw_title": "Firebird for Families",
-   "performer": "Willoughby Symphony Orchestra",
-   "performer_group": "Willoughby Symphony Orchestra",
-   "programme": null,
-   "composers": [
-    "Stravinsky"
-   ],
-   "works": [],
-   "venue_name": "The Concourse Concert Hall",
-   "venue_group": "The Concourse, Chatswood",
-   "venue_address": "409 Victoria Ave, Chatswood NSW 2067",
-   "region": "sydney",
-   "metro": {
-    "station": "Chatswood",
-    "minutes": 7,
-    "on_line": true
-   },
-   "url": "https://www.willoughbysymphony.com.au/Events/Firebird-for-Families",
-   "source": "Willoughby Symphony",
-   "date": "2027-11-06",
-   "time": null,
-   "start_utc": null,
-   "time_confirmed": false,
-   "sort_key": 202711069999,
-   "date_string": "Saturday, 06 November 2027",
-   "time_string": "Time TBA",
-   "month_key": "2027-11",
-   "month_label": "November 2027",
-   "weekday": 5,
-   "is_weekend": true,
-   "is_matinee": false,
-   "daypart": "tba",
-   "access": "public",
-   "formats": [
-    "family"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-10-10T16:43:13",
-   "first_seen": "2026-09-24T07:49:13",
-   "sequence": 1,
    "feed_format": 2
   },
   {
