@@ -8,61 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:66f6d44b@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Lessons & Carols - Sydney Philharmonia Choirs
-LOCATION:St Philip's Church\, 3 York Street\, Sydney NSW 2000
-DESCRIPTION:Sydney Philharmonia Choirs\nVenue: St Philip's Church\nConfirm 
- details and book: https://whatson.cityofsydney.nsw.gov.au/events/lessons-a
- nd-carols\nListing source: City of Sydney What's On. Times and availabilit
- y change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/lessons-and-carols
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:424cda1f@matinee-finder
-DTSTAMP:20261130T005448Z
-LAST-MODIFIED:20261130T005448Z
-SEQUENCE:0
-DTSTART:20261219T053000Z
-DTEND:20261219T073000Z
-SUMMARY:Monthly QVB Classical Pop-Up Concert
-LOCATION:Queen Victoria Building\, 455 George Street\, Sydney NSW 2000
-DESCRIPTION:Concerts for All\nVenue: Queen Victoria Building\nConfirm detai
- ls and book: https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-
- pop-up\nListing source: City of Sydney What's On. Times and availability c
- hange - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/qvb-classical-pop-up
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
-UID:8a11436d@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
-DTSTART:20261219T080000Z
-DTEND:20261219T100000Z
-SUMMARY:New Currents
-LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
- 0
-DESCRIPTION:Sydney Opera House\nVenue: Utzon Room\, Sydney Opera House\nCon
- firm details and book: https://www.sydneyoperahouse.com/classical-music/ne
- w-currents\nListing source: Sydney Opera House. Times and availability cha
- nge - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/classical-music/new-currents
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:dbde1fdb@matinee-finder
 DTSTAMP:20261110T034551Z
 LAST-MODIFIED:20261110T034551Z
