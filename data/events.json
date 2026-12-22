@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T12:03:00",
- "generated_date": "2026-12-22",
+ "generated_at": "2026-12-23T10:34:40",
+ "generated_date": "2026-12-23",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 566,
-  "public": 541,
-  "matinee": 181,
-  "public_matinee": 156,
+  "total": 568,
+  "public": 543,
+  "matinee": 182,
+  "public_matinee": 157,
   "tba": 1,
   "needs_review": 1,
   "stale": 0
@@ -373,15 +373,15 @@
    "status": "ok",
    "count": 218,
    "previous_count": 218,
-   "last_success": "2026-12-22T12:00:10",
+   "last_success": "2026-12-23T10:33:19",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
-   "count": 190,
-   "previous_count": 184,
-   "last_success": "2026-12-22T12:01:13",
+   "count": 192,
+   "previous_count": 190,
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-22T12:01:22",
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-22T12:01:28",
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-22T12:02:32",
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
@@ -413,15 +413,15 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-22T12:02:36",
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
    "name": "City of Sydney What's On",
    "status": "ok",
    "count": 64,
-   "previous_count": 62,
-   "last_success": "2026-12-22T12:02:48",
+   "previous_count": 64,
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   },
   {
@@ -429,7 +429,7 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-22T12:02:59",
+   "last_success": "2026-12-23T10:34:40",
    "message": ""
   }
  ],
@@ -2993,6 +2993,51 @@
    "url": "https://www.sydneyoperahouse.com/opera-australia/2027-season/great-opera-hits-2027",
    "source": "Sydney Opera House",
    "date": "2027-01-31",
+   "time": "13:00",
+   "start_utc": "20270131T020000Z",
+   "time_confirmed": true,
+   "sort_key": 202701311300,
+   "date_string": "Sunday, 31 January 2027",
+   "time_string": "1:00 PM",
+   "month_key": "2027-01",
+   "month_label": "January 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": true,
+   "daypart": "afternoon_early",
+   "access": "public",
+   "formats": [
+    "opera"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-23T10:34:40",
+   "first_seen": "2026-11-01T18:03:21",
+   "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "21023d41",
+   "title": "Great Opera Hits 2027",
+   "raw_title": "Great Opera Hits 2027",
+   "performer": "Opera Australia",
+   "performer_group": "Opera Australia",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Joan Sutherland Theatre, Sydney Opera House",
+   "venue_group": "Sydney Opera House",
+   "venue_address": "Bennelong Point, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 18,
+    "on_line": true
+   },
+   "url": "https://www.sydneyoperahouse.com/opera-australia/2027-season/great-opera-hits-2027",
+   "source": "Sydney Opera House",
+   "date": "2027-01-31",
    "time": "17:00",
    "start_utc": "20270131T060000Z",
    "time_confirmed": true,
@@ -3012,8 +3057,8 @@
    "needs_review": false,
    "classified_by": "default",
    "stale": false,
-   "last_changed": "2026-11-01T18:03:21",
-   "first_seen": "2026-11-01T18:03:21",
+   "last_changed": "2026-12-23T10:34:40",
+   "first_seen": "2026-12-23T10:34:40",
    "sequence": 0,
    "feed_format": 2
   },
@@ -7001,6 +7046,51 @@
    "last_changed": "2026-10-10T16:43:13",
    "first_seen": "2026-08-20T05:07:46",
    "sequence": 1,
+   "feed_format": 2
+  },
+  {
+   "id": "1a734a02",
+   "title": "Great Opera Hits 2027",
+   "raw_title": "Great Opera Hits 2027",
+   "performer": "Opera Australia",
+   "performer_group": "Opera Australia",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Joan Sutherland Theatre, Sydney Opera House",
+   "venue_group": "Sydney Opera House",
+   "venue_address": "Bennelong Point, Sydney NSW 2000",
+   "region": "sydney",
+   "metro": {
+    "station": "Martin Place",
+    "minutes": 18,
+    "on_line": true
+   },
+   "url": "https://www.sydneyoperahouse.com/opera-australia/2027-season/great-opera-hits-2027",
+   "source": "Sydney Opera House",
+   "date": "2027-02-28",
+   "time": "18:30",
+   "start_utc": "20270228T073000Z",
+   "time_confirmed": true,
+   "sort_key": 202702281830,
+   "date_string": "Sunday, 28 February 2027",
+   "time_string": "6:30 PM",
+   "month_key": "2027-02",
+   "month_label": "February 2027",
+   "weekday": 6,
+   "is_weekend": true,
+   "is_matinee": false,
+   "daypart": "twilight",
+   "access": "public",
+   "formats": [
+    "opera"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-23T10:34:40",
+   "first_seen": "2026-12-23T10:34:40",
+   "sequence": 0,
    "feed_format": 2
   },
   {
