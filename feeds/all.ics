@@ -4444,6 +4444,44 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
+UID:3d1d9506@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20270422T000000Z
+DTEND:20270422T020000Z
+SUMMARY:The Big Book of Music
+LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
+ 0
+DESCRIPTION:Kids Families\nVenue: Utzon Room\, Sydney Opera House\nConfirm 
+ details and book: https://www.sydneyoperahouse.com/kids-families/big-book-
+ music\nListing source: Sydney Opera House. Times and availability change -
+  always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/big-book-music
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:03970579@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20270422T020000Z
+DTEND:20270422T040000Z
+SUMMARY:The Big Book of Music
+LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
+ 0
+DESCRIPTION:Kids Families\nVenue: Utzon Room\, Sydney Opera House\nConfirm 
+ details and book: https://www.sydneyoperahouse.com/kids-families/big-book-
+ music\nListing source: Sydney Opera House. Times and availability change -
+  always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/big-book-music
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
 UID:86a58301@matinee-finder
 DTSTAMP:20261010T054313Z
 LAST-MODIFIED:20261010T054313Z
@@ -4460,6 +4498,25 @@ DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
 URL:https://www.sydneysymphony.com/events/dalia-stasevska-conducts-dvorak-2
  027
 CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:968aec14@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20270422T090000Z
+DTEND:20270422T110000Z
+SUMMARY:The Big Book of Music
+LOCATION:Utzon Room\, Sydney Opera House\, Bennelong Point\, Sydney NSW 200
+ 0
+DESCRIPTION:Kids Families\nVenue: Utzon Room\, Sydney Opera House\nConfirm 
+ details and book: https://www.sydneyoperahouse.com/kids-families/big-book-
+ music\nListing source: Sydney Opera House. Times and availability change -
+  always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/big-book-music
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
@@ -6684,17 +6741,16 @@ TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
 BEGIN:VEVENT
-UID:4e879a42@matinee-finder
-DTSTAMP:20261010T054313Z
-LAST-MODIFIED:20261010T054313Z
-SEQUENCE:1
+UID:191eeadd@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
 DTSTART:20270719T000000Z
 DTEND:20270719T020000Z
 SUMMARY:Teachers Conducting Masterclass - Sydney Symphony Orchestra
-LOCATION:Concert Hall\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2
- 000
-DESCRIPTION:Sydney Symphony Orchestra\nVenue: Concert Hall\, Sydney Opera H
- ouse\nConfirm details and book: https://www.sydneysymphony.com/events/teac
+LOCATION:Eugene Goossens Hall\, ABC Ultimo\, Sydney\, NSW
+DESCRIPTION:Sydney Symphony Orchestra\nVenue: Eugene Goossens Hall\, ABC Ul
+ timo\nConfirm details and book: https://www.sydneysymphony.com/events/teac
  hers-conducting-masterclass-2027\nListing source: Sydney Symphony Orchestr
  a. Times and availability change - always confirm with the venue.
 URL:https://www.sydneysymphony.com/events/teachers-conducting-masterclass-2
@@ -9496,6 +9552,60 @@ DESCRIPTION:Pinchgut Opera\nVenue: City Recital Hall\nConfirm details and b
   confirm with the venue.
 URL:https://www.cityrecitalhall.com/whats-on/events/partenope-by-handel/
 CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:2a614ea1@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20271109T080000Z
+DTEND:20271109T100000Z
+SUMMARY:Lennie’s Great Adventure
+LOCATION:Studio\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2000
+DESCRIPTION:Kids Families\nVenue: Studio\, Sydney Opera House\nConfirm deta
+ ils and book: https://www.sydneyoperahouse.com/kids-families/lennies-great
+ -adventure\nListing source: Sydney Opera House. Times and availability cha
+ nge - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/lennies-great-adventure
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:4893b9b9@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20271110T000000Z
+DTEND:20271110T020000Z
+SUMMARY:Lennie’s Great Adventure
+LOCATION:Studio\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2000
+DESCRIPTION:Kids Families\nVenue: Studio\, Sydney Opera House\nConfirm deta
+ ils and book: https://www.sydneyoperahouse.com/kids-families/lennies-great
+ -adventure\nListing source: Sydney Opera House. Times and availability cha
+ nge - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/lennies-great-adventure
+CATEGORIES:opera
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:3fee30de@matinee-finder
+DTSTAMP:20261222T010300Z
+LAST-MODIFIED:20261222T010300Z
+SEQUENCE:0
+DTSTART:20271110T080000Z
+DTEND:20271110T100000Z
+SUMMARY:Lennie’s Great Adventure
+LOCATION:Studio\, Sydney Opera House\, Bennelong Point\, Sydney NSW 2000
+DESCRIPTION:Kids Families\nVenue: Studio\, Sydney Opera House\nConfirm deta
+ ils and book: https://www.sydneyoperahouse.com/kids-families/lennies-great
+ -adventure\nListing source: Sydney Opera House. Times and availability cha
+ nge - always confirm with the venue.
+URL:https://www.sydneyoperahouse.com/kids-families/lennies-great-adventure
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT
