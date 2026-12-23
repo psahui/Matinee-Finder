@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:dbde1fdb@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
-SUMMARY:Sydney Town Hall organ recitals
-LOCATION:Sydney Town Hall\, 483 George Street
-DESCRIPTION:City of Sydney\nVenue: Sydney Town Hall\nConfirm details and bo
- ok: https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-
- recitals\nListing source: City of Sydney What's On. Times and availability
-  change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-r
- ecitals
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:01b0e741@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z

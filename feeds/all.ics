@@ -8,25 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:dbde1fdb@matinee-finder
-DTSTAMP:20261110T034551Z
-LAST-MODIFIED:20261110T034551Z
-SEQUENCE:0
-DTSTART:20261223T020000Z
-DTEND:20261223T040000Z
-SUMMARY:Sydney Town Hall organ recitals
-LOCATION:Sydney Town Hall\, 483 George Street
-DESCRIPTION:City of Sydney\nVenue: Sydney Town Hall\nConfirm details and bo
- ok: https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-
- recitals\nListing source: City of Sydney What's On. Times and availability
-  change - always confirm with the venue.
-URL:https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-r
- ecitals
-CATEGORIES:concert
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:41b0c663@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
@@ -1746,6 +1727,25 @@ DESCRIPTION:Australian Chamber Orchestra\nVenue: City Recital Hall\nConfirm
  nge - always confirm with the venue.
 URL:https://www.cityrecitalhall.com/whats-on/events/nicolas-altstaedt/
 CATEGORIES:concert
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:58d62091@matinee-finder
+DTSTAMP:20261223T233239Z
+LAST-MODIFIED:20261223T233239Z
+SEQUENCE:0
+DTSTART:20270213T080000Z
+DTEND:20270213T100000Z
+SUMMARY:Valentine's Opera\, Wine & Dine - "The Romance of Opera"
+LOCATION:Castlereagh Boutique Hotel\, 169 Castlereagh Street
+DESCRIPTION:Opera Bites\nVenue: Castlereagh Boutique Hotel\nConfirm details
+  and book: https://whatson.cityofsydney.nsw.gov.au/events/valentines-opera
+ -wine-dine-the-romance-of-opera\nListing source: City of Sydney What's On.
+  Times and availability change - always confirm with the venue.
+URL:https://whatson.cityofsydney.nsw.gov.au/events/valentines-opera-wine-di
+ ne-the-romance-of-opera
+CATEGORIES:opera
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 END:VEVENT

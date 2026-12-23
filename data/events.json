@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T10:34:40",
- "generated_date": "2026-12-23",
+ "generated_at": "2026-12-24T10:32:39",
+ "generated_date": "2026-12-24",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 568,
   "public": 543,
-  "matinee": 182,
-  "public_matinee": 157,
+  "matinee": 181,
+  "public_matinee": 156,
   "tba": 1,
   "needs_review": 1,
   "stale": 0
@@ -373,15 +373,15 @@
    "status": "ok",
    "count": 218,
    "previous_count": 218,
-   "last_success": "2026-12-23T10:33:19",
+   "last_success": "2026-12-24T10:31:18",
    "message": ""
   },
   {
    "name": "Sydney Opera House",
    "status": "ok",
    "count": 192,
-   "previous_count": 190,
-   "last_success": "2026-12-23T10:34:40",
+   "previous_count": 192,
+   "last_success": "2026-12-24T10:31:57",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:04",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:10",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:14",
    "message": ""
   },
   {
@@ -413,7 +413,7 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:18",
    "message": ""
   },
   {
@@ -421,7 +421,7 @@
    "status": "ok",
    "count": 64,
    "previous_count": 64,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:29",
    "message": ""
   },
   {
@@ -429,56 +429,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-23T10:34:40",
+   "last_success": "2026-12-24T10:32:39",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "dbde1fdb",
-   "title": "Sydney Town Hall organ recitals",
-   "raw_title": "Sydney Town Hall organ recitals",
-   "performer": "City of Sydney",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "Sydney Town Hall",
-   "venue_group": "Sydney Town Hall",
-   "venue_address": "483 George Street",
-   "region": "sydney",
-   "metro": {
-    "station": "Gadigal",
-    "minutes": 4,
-    "on_line": true
-   },
-   "url": "https://whatson.cityofsydney.nsw.gov.au/events/sydney-town-hall-organ-recitals",
-   "source": "City of Sydney What's On",
-   "date": "2026-12-23",
-   "time": "13:00",
-   "start_utc": "20261223T020000Z",
-   "time_confirmed": true,
-   "sort_key": 202612231300,
-   "date_string": "Wednesday, 23 December 2026",
-   "time_string": "1:00 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 2,
-   "is_weekend": false,
-   "is_matinee": true,
-   "daypart": "afternoon_early",
-   "access": "public",
-   "formats": [
-    "concert"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-10T14:45:51",
-   "first_seen": "2026-11-10T14:45:51",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "41b0c663",
    "title": "Great Opera Hits 2026",
@@ -4796,6 +4751,47 @@
    "stale": false,
    "last_changed": "2026-11-01T17:34:55",
    "first_seen": "2026-11-01T17:34:55",
+   "sequence": 0,
+   "feed_format": 2
+  },
+  {
+   "id": "58d62091",
+   "title": "Valentine's Opera, Wine & Dine - \"The Romance of Opera\"",
+   "raw_title": "Valentine's Opera, Wine & Dine - \"The Romance of Opera\"",
+   "performer": "Opera Bites",
+   "performer_group": "Other / various",
+   "programme": null,
+   "composers": [],
+   "works": [],
+   "venue_name": "Castlereagh Boutique Hotel",
+   "venue_group": "Other venues",
+   "venue_address": "169 Castlereagh Street",
+   "region": "sydney",
+   "metro": null,
+   "url": "https://whatson.cityofsydney.nsw.gov.au/events/valentines-opera-wine-dine-the-romance-of-opera",
+   "source": "City of Sydney What's On",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "start_utc": "20270213T080000Z",
+   "time_confirmed": true,
+   "sort_key": 202702131900,
+   "date_string": "Saturday, 13 February 2027",
+   "time_string": "7:00 PM",
+   "month_key": "2027-02",
+   "month_label": "February 2027",
+   "weekday": 5,
+   "is_weekend": true,
+   "is_matinee": false,
+   "daypart": "evening",
+   "access": "public",
+   "formats": [
+    "opera"
+   ],
+   "needs_review": false,
+   "classified_by": "default",
+   "stale": false,
+   "last_changed": "2026-12-24T10:32:39",
+   "first_seen": "2026-12-24T10:32:39",
    "sequence": 0,
    "feed_format": 2
   },
