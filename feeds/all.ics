@@ -8,26 +8,6 @@ X-WR-TIMEZONE:Australia/Sydney
 X-PUBLISHED-TTL:P1D
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
-UID:41b0c663@matinee-finder
-DTSTAMP:20261101T070321Z
-LAST-MODIFIED:20261101T070321Z
-SEQUENCE:0
-DTSTART:20261224T080000Z
-DTEND:20261224T100000Z
-SUMMARY:Great Opera Hits 2026 - Opera Australia
-LOCATION:Joan Sutherland Theatre\, Sydney Opera House\, Bennelong Point\, S
- ydney NSW 2000
-DESCRIPTION:Opera Australia\nVenue: Joan Sutherland Theatre\, Sydney Opera 
- House\nConfirm details and book: https://www.sydneyoperahouse.com/opera-au
- stralia/2026-season/great-opera-hits-2026\nListing source: Sydney Opera Ho
- use. Times and availability change - always confirm with the venue.
-URL:https://www.sydneyoperahouse.com/opera-australia/2026-season/great-oper
- a-hits-2026
-CATEGORIES:opera
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-END:VEVENT
-BEGIN:VEVENT
 UID:01b0e741@matinee-finder
 DTSTAMP:20261101T070321Z
 LAST-MODIFIED:20261101T070321Z
