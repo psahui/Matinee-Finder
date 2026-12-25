@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-25T10:15:56",
- "generated_date": "2026-12-25",
+ "generated_at": "2026-12-26T10:15:58",
+ "generated_date": "2026-12-26",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 567,
@@ -373,7 +373,7 @@
    "status": "ok",
    "count": 218,
    "previous_count": 218,
-   "last_success": "2026-12-25T10:15:24",
+   "last_success": "2026-12-26T10:12:47",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 192,
    "previous_count": 192,
-   "last_success": "2026-12-25T10:15:52",
+   "last_success": "2026-12-26T10:13:38",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-25T10:15:52",
+   "last_success": "2026-12-26T10:14:05",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-25T10:15:55",
+   "last_success": "2026-12-26T10:14:29",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-25T10:15:55",
+   "last_success": "2026-12-26T10:15:34",
    "message": ""
   },
   {
@@ -413,7 +413,7 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-25T10:15:55",
+   "last_success": "2026-12-26T10:15:38",
    "message": ""
   },
   {
@@ -421,7 +421,7 @@
    "status": "ok",
    "count": 64,
    "previous_count": 64,
-   "last_success": "2026-12-25T10:15:55",
+   "last_success": "2026-12-26T10:15:48",
    "message": ""
   },
   {
@@ -429,7 +429,7 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-25T10:15:55",
+   "last_success": "2026-12-26T10:15:58",
    "message": ""
   }
  ],
