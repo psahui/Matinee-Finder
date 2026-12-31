@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T10:56:59",
- "generated_date": "2026-12-30",
+ "generated_at": "2026-12-31T11:10:36",
+ "generated_date": "2026-12-31",
  "timezone": "Australia/Sydney",
  "counts": {
   "total": 563,
@@ -373,7 +373,7 @@
    "status": "ok",
    "count": 218,
    "previous_count": 218,
-   "last_success": "2026-12-30T10:56:03",
+   "last_success": "2026-12-31T11:09:06",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 183,
    "previous_count": 183,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:09:49",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:09:58",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:10:04",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:10:07",
    "message": ""
   },
   {
@@ -413,7 +413,7 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:10:12",
    "message": ""
   },
   {
@@ -421,7 +421,7 @@
    "status": "ok",
    "count": 64,
    "previous_count": 64,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:10:24",
    "message": ""
   },
   {
@@ -429,7 +429,7 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-30T10:56:58",
+   "last_success": "2026-12-31T11:10:36",
    "message": ""
   }
  ],
@@ -4572,8 +4572,8 @@
   },
   {
    "id": "de4afc3f",
-   "title": "2027 Inaugural \"Radiant Stars\" International Music Festival",
-   "raw_title": "2027 Inaugural \"Radiant Stars\" International Music Festival",
+   "title": "2027 Inaugural “Radiant Stars” International Music Festival",
+   "raw_title": "2027 Inaugural “Radiant Stars” International Music Festival",
    "performer": "Sydney Opera House",
    "performer_group": "Other / various",
    "programme": null,
@@ -4610,9 +4610,9 @@
    "needs_review": false,
    "classified_by": "default",
    "stale": false,
-   "last_changed": "2026-11-28T12:42:34",
+   "last_changed": "2026-12-31T11:10:36",
    "first_seen": "2026-11-28T12:42:34",
-   "sequence": 0,
+   "sequence": 1,
    "feed_format": 2
   },
   {
