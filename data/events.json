@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "generated_at": "2026-12-31T11:10:36",
- "generated_date": "2026-12-31",
+ "generated_at": "2027-01-01T10:54:44",
+ "generated_date": "2027-01-01",
  "timezone": "Australia/Sydney",
  "counts": {
-  "total": 563,
-  "public": 538,
+  "total": 561,
+  "public": 536,
   "matinee": 179,
   "public_matinee": 154,
   "tba": 1,
@@ -373,7 +373,7 @@
    "status": "ok",
    "count": 218,
    "previous_count": 218,
-   "last_success": "2026-12-31T11:09:06",
+   "last_success": "2027-01-01T10:54:05",
    "message": ""
   },
   {
@@ -381,7 +381,7 @@
    "status": "ok",
    "count": 183,
    "previous_count": 183,
-   "last_success": "2026-12-31T11:09:49",
+   "last_success": "2027-01-01T10:54:41",
    "message": ""
   },
   {
@@ -389,7 +389,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-31T11:09:58",
+   "last_success": "2027-01-01T10:54:41",
    "message": ""
   },
   {
@@ -397,7 +397,7 @@
    "status": "ok",
    "count": 18,
    "previous_count": 18,
-   "last_success": "2026-12-31T11:10:04",
+   "last_success": "2027-01-01T10:54:43",
    "message": ""
   },
   {
@@ -405,7 +405,7 @@
    "status": "ok",
    "count": 5,
    "previous_count": 5,
-   "last_success": "2026-12-31T11:10:07",
+   "last_success": "2027-01-01T10:54:43",
    "message": ""
   },
   {
@@ -413,7 +413,7 @@
    "status": "ok",
    "count": 81,
    "previous_count": 81,
-   "last_success": "2026-12-31T11:10:12",
+   "last_success": "2027-01-01T10:54:43",
    "message": ""
   },
   {
@@ -421,7 +421,7 @@
    "status": "ok",
    "count": 64,
    "previous_count": 64,
-   "last_success": "2026-12-31T11:10:24",
+   "last_success": "2027-01-01T10:54:43",
    "message": ""
   },
   {
@@ -429,103 +429,11 @@
    "status": "ok",
    "count": 8,
    "previous_count": 8,
-   "last_success": "2026-12-31T11:10:36",
+   "last_success": "2027-01-01T10:54:43",
    "message": ""
   }
  ],
  "items": [
-  {
-   "id": "528f66ea",
-   "title": "La Bohème on New Year’s Eve",
-   "raw_title": "La Bohème on New Year’s Eve",
-   "performer": "Opera Australia",
-   "performer_group": "Opera Australia",
-   "programme": null,
-   "composers": [
-    "Puccini"
-   ],
-   "works": [],
-   "venue_name": "Joan Sutherland Theatre, Sydney Opera House",
-   "venue_group": "Sydney Opera House",
-   "venue_address": "Bennelong Point, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 18,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/opera-australia/2027-season/boheme-nye",
-   "source": "Sydney Opera House",
-   "date": "2026-12-31",
-   "time": "19:45",
-   "start_utc": "20261231T084500Z",
-   "time_confirmed": true,
-   "sort_key": 202612311945,
-   "date_string": "Thursday, 31 December 2026",
-   "time_string": "7:45 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 3,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "opera"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T18:03:21",
-   "first_seen": "2026-11-01T18:03:21",
-   "sequence": 0,
-   "feed_format": 2
-  },
-  {
-   "id": "321f93a8",
-   "title": "New Year’s Eve Opera Gala 2026",
-   "raw_title": "New Year’s Eve Opera Gala 2026",
-   "performer": "Opera",
-   "performer_group": "Other / various",
-   "programme": null,
-   "composers": [],
-   "works": [],
-   "venue_name": "Concert Hall, Sydney Opera House",
-   "venue_group": "Sydney Opera House",
-   "venue_address": "Bennelong Point, Sydney NSW 2000",
-   "region": "sydney",
-   "metro": {
-    "station": "Martin Place",
-    "minutes": 18,
-    "on_line": true
-   },
-   "url": "https://www.sydneyoperahouse.com/opera/new-years-eve-opera-gala-2026",
-   "source": "Sydney Opera House",
-   "date": "2026-12-31",
-   "time": "19:45",
-   "start_utc": "20261231T084500Z",
-   "time_confirmed": true,
-   "sort_key": 202612311945,
-   "date_string": "Thursday, 31 December 2026",
-   "time_string": "7:45 PM",
-   "month_key": "2026-12",
-   "month_label": "December 2026",
-   "weekday": 3,
-   "is_weekend": false,
-   "is_matinee": false,
-   "daypart": "evening",
-   "access": "public",
-   "formats": [
-    "opera"
-   ],
-   "needs_review": false,
-   "classified_by": "default",
-   "stale": false,
-   "last_changed": "2026-11-01T18:03:21",
-   "first_seen": "2026-11-01T18:03:21",
-   "sequence": 0,
-   "feed_format": 2
-  },
   {
    "id": "24da0ec9",
    "title": "Great Opera Hits 2027",
